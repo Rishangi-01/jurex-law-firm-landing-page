@@ -1,9 +1,9 @@
 
 "use client";
 
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import Image from "next/image";
-import { AnimatePresence, motion } from "framer-motion";
+import { motion, useInView } from "framer-motion";
 import {
   Gavel,
   ArrowLeft,
@@ -27,6 +27,8 @@ export default function ClientReviews() {
   const reviewCount = reviews.length;
   const [currentIndex, setCurrentIndex] = useState(0);
   const [isPaused, setIsPaused] = useState(false);
+  const sectionRef = useRef<HTMLElement | null>(null);
+  const isSectionInView = useInView(sectionRef, { amount: 0.2 });
 
   const currentReview = reviews[currentIndex];
 
@@ -42,17 +44,18 @@ export default function ClientReviews() {
 
   // Automatic testimonial slider
   useEffect(() => {
-    if (isPaused) return;
+    if (isPaused || !isSectionInView || reviewCount < 2) return;
 
     const interval = setInterval(() => {
       nextReview();
     }, 5000);
 
     return () => clearInterval(interval);
-  }, [isPaused, nextReview]);
+  }, [isPaused, isSectionInView, nextReview, reviewCount]);
 
   return (
     <section
+      ref={sectionRef}
       id="testimonials"
       className="relative w-full overflow-hidden bg-[#192a35] py-8 sm:py-12 lg:py-16"
       style={{
@@ -239,15 +242,7 @@ export default function ClientReviews() {
               "
             />
 
-            <AnimatePresence mode="popLayout">
-              <motion.div
-                key={currentReview.id}
-                initial={{ opacity: 0, y: 25 }}
-                animate={{ opacity: 1, y: 0 }}
-                exit={{ opacity: 0, y: -20 }}
-                transition={{ duration: 0.45, ease: "easeInOut" }}
-                className="relative z-10 flex flex-1 flex-col"
-              >
+            <div className="relative z-10 flex flex-1 flex-col">
 
                 {/* Stars */}
                 <div className="mb-4 flex items-center gap-1">
@@ -351,8 +346,7 @@ export default function ClientReviews() {
                   </div>
                 </div>
 
-              </motion.div>
-            </AnimatePresence>
+            </div>
           </motion.div>
         </div>
 
