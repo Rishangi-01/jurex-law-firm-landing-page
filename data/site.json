@@ -1,0 +1,2550 @@
+{
+  "Insurance": {
+    "templateComponents": {
+      "template-1": {
+        "shared": {
+          "Site": "InsuranceSite1",
+          "Header": "InsuranceHeader1",
+          "Footer": "InsuranceFooter1"
+        },
+        "pages": {
+          "home": {
+            "components": [
+              {
+                "key": "Hero",
+                "component": "InsuranceHero1"
+              },
+              {
+                "key": "Highlights",
+                "component": "InsuranceHighlights1"
+              },
+              {
+                "key": "About",
+                "component": "InsuranceAbout1"
+              },
+              {
+                "key": "Plans",
+                "component": "InsurancePlans1"
+              },
+              {
+                "key": "Process",
+                "component": "InsuranceProcess1"
+              },
+              {
+                "key": "Stats",
+                "component": "InsuranceStats1"
+              },
+              {
+                "key": "Testimonials",
+                "component": "InsuranceTestimonials1"
+              },
+              {
+                "key": "Cta",
+                "component": "InsuranceCta1"
+              },
+              {
+                "key": "Blog",
+                "component": "InsuranceBlog1"
+              }
+            ]
+          },
+          "about-us": {
+            "components": [
+              {
+                "key": "About",
+                "component": "InsuranceAbout1"
+              },
+              {
+                "key": "Stats",
+                "component": "InsuranceStats1"
+              },
+              {
+                "key": "WhyChooseUs",
+                "component": "InsuranceWhyChooseUs1"
+              }
+            ]
+          },
+          "insurance-plans": {
+            "components": [
+              {
+                "key": "Plans",
+                "component": "InsurancePlans1"
+              }
+            ]
+          },
+          "insurance-plan-detail": {
+            "expand": "items",
+            "components": [
+              {
+                "key": "PlanDetail",
+                "component": "InsurancePlanDetail1"
+              },
+              {
+                "key": "EnquiryForm",
+                "component": "InsuranceEnquiryForm1"
+              }
+            ]
+          },
+          "blogs": {
+            "components": [
+              {
+                "key": "Blog",
+                "component": "InsuranceBlog1"
+              }
+            ]
+          },
+          "blog-detail": {
+            "expand": "items",
+            "components": [
+              {
+                "key": "BlogDetail",
+                "component": "InsuranceBlogDetail1"
+              }
+            ]
+          },
+          "contact-us": {
+            "components": [
+              {
+                "key": "ContactPage",
+                "component": "InsuranceContactPage1"
+              },
+              {
+                "key": "EnquiryForm",
+                "component": "InsuranceEnquiryForm1"
+              }
+            ]
+          },
+          "enquire-now": {
+            "components": [
+              {
+                "key": "EnquirePage",
+                "component": "InsuranceEnquirePage1"
+              },
+              {
+                "key": "EnquiryForm",
+                "component": "InsuranceEnquiryForm1"
+              }
+            ]
+          },
+          "thank-you": {
+            "components": [
+              {
+                "key": "ThankYouPage",
+                "component": "InsuranceThankYouPage1"
+              }
+            ]
+          },
+          "faq": {
+            "components": [
+              {
+                "key": "FaqPage",
+                "component": "InsuranceFaqPage1"
+              }
+            ]
+          },
+          "privacy-policy": {
+            "components": [
+              {
+                "key": "PolicyPages",
+                "component": "InsurancePolicyPages1"
+              }
+            ]
+          },
+          "terms-and-conditions": {
+            "components": [
+              {
+                "key": "PolicyPages",
+                "component": "InsurancePolicyPages1"
+              }
+            ]
+          },
+          "cookie-policy": {
+            "components": [
+              {
+                "key": "PolicyPages",
+                "component": "InsurancePolicyPages1"
+              }
+            ]
+          },
+          "sitemap": {
+            "components": [
+              {
+                "key": "SitemapPage",
+                "component": "InsuranceSitemapPage1"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "commerce": {
+      "productDetails": {
+        "hero": {
+          "breadcrumbLabel": "Breadcrumb",
+          "image": {
+            "src": "/images/hero.webp",
+            "alt": "Elegant fine jewellery with gold bracelets and diamond rings"
+          },
+          "heading": "Collection Detail",
+          "homeLabel": "Home",
+          "homeHref": "/",
+          "currentLabel": "Collection Detail"
+        },
+        "product": {
+          "name": "Eternal Premium Diamond Ring",
+          "price": 2499,
+          "rating": 4.8,
+          "reviews": 24,
+          "description": "A symbol of everlasting love, this exquisite diamond ring features a brilliant-cut center stone set in 18k gold, designed to shine for a lifetime. Crafted in premium white gold, this elegant piece is perfect for engagements, anniversaries or special occasions. This elegant ring showcases a brilliant round-cut diamond, carefully set in a handcrafted 18k gold band. Designed for those who appreciate fine craftsmanship and timeless beauty.",
+          "enquiryNow": {
+            "label": "Enquiry Now",
+            "href": "/enquiry-now"
+          },
+          "features": [
+            {
+              "label": "18k Gold",
+              "icon": "gem"
+            },
+            {
+              "label": "Certified Diamond",
+              "icon": "shield-check"
+            },
+            {
+              "label": "Lifetime Warranty",
+              "icon": "returns"
+            },
+            {
+              "label": "Free Shipping",
+              "icon": "truck"
+            }
+          ],
+          "sizes": [
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          "initialSize": "7",
+          "images": [
+            {
+              "src": "/images/home/banner3.webp",
+              "alt": "Eternal diamond ring front view"
+            },
+            {
+              "src": "/images/about/banner1.webp",
+              "alt": "Diamond ring side detail"
+            },
+            {
+              "src": "/images/home/banner2.webp",
+              "alt": "Luxury jewelry close-up"
+            }
+          ]
+        },
+        "copy": {
+          "collection": "The Signature Collection",
+          "reviews": "{count} reviews",
+          "ratingAria": "Rated {rating} out of 5",
+          "selectSize": "Select Ring Size",
+          "sizeGuide": "Size Guide",
+          "quantity": "Quantity",
+          "decreaseQuantity": "Decrease quantity",
+          "increaseQuantity": "Increase quantity",
+          "addToCart": "Add to Cart",
+          "addedToCart": "Added to Cart",
+          "addToWishlist": "Add to Wishlist",
+          "addedToWishlist": "Added to Wishlist",
+          "removeFromWishlist": "Remove from wishlist",
+          "addProductToWishlist": "Add to wishlist",
+          "addedConfirmation": "Added to your shopping bag",
+          "cartCount": "Demo cart items added: {count}",
+          "dismissConfirmation": "Dismiss confirmation",
+          "previousImage": "Previous product image",
+          "nextImage": "Next product image",
+          "viewImage": "View image {index}",
+          "findFit": "Find your perfect fit",
+          "sizeGuideTitle": "Ring Size Guide",
+          "closeSizeGuide": "Close size guide",
+          "sizeGuideDescription": "Select your preferred size. Ring sizing can vary by region, so please confirm the sizing system before ordering.",
+          "sizeColumn": "Size",
+          "fitColumn": "Fit",
+          "selectedSize": "Currently selected",
+          "availableSize": "Available",
+          "sizeGuideNote": "This sample guide uses placeholder size labels. Replace these with your jeweler's verified size chart.",
+          "done": "Done"
+        }
+      },
+      "productExtraDetails": {
+        "eyebrow": "The Details",
+        "title": "Product Specifications",
+        "image": {
+          "src": "/images/home/banner3.webp",
+          "alt": "Eternal diamond ring in white gold"
+        },
+        "specifications": [
+          {
+            "label": "Diamond Type",
+            "value": "Lab-Grown Diamond"
+          },
+          {
+            "label": "Carat Weight",
+            "value": "1 Carat (ct.)"
+          },
+          {
+            "label": "Cut",
+            "value": "Round Brilliant Cut"
+          },
+          {
+            "label": "Color",
+            "value": "F (Near Colorless)"
+          },
+          {
+            "label": "Clarity",
+            "value": "VS1"
+          },
+          {
+            "label": "Metal Type",
+            "value": "White Gold (18K)"
+          },
+          {
+            "label": "Ring Size",
+            "value": "Available in All Sizes"
+          },
+          {
+            "label": "Certification",
+            "value": "IGI Certified"
+          }
+        ]
+      },
+      "productListing": {
+        "products": [
+          {
+            "id": 1,
+            "name": "Eternal Diamond Ring",
+            "category": "Rings",
+            "materials": [
+              "Gold",
+              "Diamond"
+            ],
+            "price": 3499,
+            "image": "/images/our-story/product3.webp"
+          },
+          {
+            "id": 2,
+            "name": "Golden Bloom Necklace",
+            "category": "Necklaces",
+            "materials": [
+              "Gold",
+              "Diamond"
+            ],
+            "price": 4999,
+            "image": "/images/our-story/product4.webp",
+            "badge": "Bestseller"
+          },
+          {
+            "id": 3,
+            "name": "Pearl Drop Earrings",
+            "category": "Earrings",
+            "materials": [
+              "Gold",
+              "Silver"
+            ],
+            "price": 2199,
+            "image": "/images/our-story/product5.webp"
+          },
+          {
+            "id": 4,
+            "name": "Royal Bangle",
+            "category": "Bracelets",
+            "materials": [
+              "Gold"
+            ],
+            "price": 1499,
+            "image": "/images/about/banner1.webp"
+          },
+          {
+            "id": 5,
+            "name": "Solitaire Ring",
+            "category": "Rings",
+            "materials": [
+              "Gold",
+              "Diamond",
+              "Platinum"
+            ],
+            "price": 3299,
+            "image": "/images/our-story/product2.webp"
+          },
+          {
+            "id": 6,
+            "name": "Celestial Earrings",
+            "category": "Earrings",
+            "materials": [
+              "Gold",
+              "Diamond"
+            ],
+            "price": 3299,
+            "image": "/images/home/banner4.webp"
+          },
+          {
+            "id": 7,
+            "name": "Golden Halo Ring",
+            "category": "Rings",
+            "materials": [
+              "Gold"
+            ],
+            "price": 2599,
+            "image": "/images/our-story/product4.webp"
+          },
+          {
+            "id": 8,
+            "name": "Classic Gold Chain",
+            "category": "Necklaces",
+            "materials": [
+              "Gold"
+            ],
+            "price": 1899,
+            "image": "/images/our-story/product5.webp"
+          },
+          {
+            "id": 9,
+            "name": "Golden Charm Bracelet",
+            "category": "Bracelets",
+            "materials": [
+              "Gold",
+              "Diamond"
+            ],
+            "price": 2899,
+            "image": "/images/home/banner4.webp"
+          }
+        ],
+        "categories": [
+          "Rings",
+          "Necklaces",
+          "Earrings",
+          "Bracelets"
+        ],
+        "materials": [
+          "Gold",
+          "Diamond",
+          "Platinum",
+          "Silver"
+        ],
+        "pageSize": 6,
+        "minimumPrice": 0,
+        "maxPrice": 50000,
+        "priceStep": 500,
+        "defaultSort": "featured",
+        "sortOptions": [
+          {
+            "value": "featured",
+            "label": "Best Selling"
+          },
+          {
+            "value": "price-low",
+            "label": "Price: Low to High"
+          },
+          {
+            "value": "price-high",
+            "label": "Price: High to Low"
+          },
+          {
+            "value": "name",
+            "label": "Name: A to Z"
+          }
+        ],
+        "copy": {
+          "filters": "Filters",
+          "clearAll": "Clear all",
+          "category": "Category",
+          "priceRange": "Price Range",
+          "maximumPrice": "Maximum price",
+          "materials": "Material",
+          "sortBy": "Sort By",
+          "sortProducts": "Sort products",
+          "sort": "Sort",
+          "productsCount": "{count} products",
+          "showing": "Showing",
+          "of": "of",
+          "crafted": "Crafted to be cherished",
+          "viewProduct": "View Product",
+          "viewProductAria": "View {name}",
+          "addToWishlist": "Add {name} to wishlist",
+          "removeFromWishlist": "Remove {name} from wishlist",
+          "inclusiveTaxes": "Inclusive of taxes",
+          "noProducts": "No pieces found",
+          "emptyDescription": "Try changing your filters to discover more of our collection.",
+          "clearFilters": "Clear Filters",
+          "previousPage": "Previous page",
+          "page": "Page {page}",
+          "nextPage": "Next page",
+          "closeFilters": "Close filters",
+          "productFilters": "Product filters",
+          "showProducts": "Show {count} Products",
+          "resetFilters": "Reset Filters",
+          "minimumPrice": "₹0",
+          "collectionHref": "/collections/collection-details"
+        }
+      },
+      "gallery": {
+        "headingPrefix": "Our",
+        "headingHighlight": "Gallery",
+        "description": "Explore our exquisite collection of handcrafted jewellery, capturing timeless elegance and fine craftsmanship.",
+        "paginationAriaLabel": "Gallery pagination",
+        "previousPageLabel": "Previous page",
+        "nextPageLabel": "Next page",
+        "goToPageLabelTemplate": "Go to gallery page {page}",
+        "pageLabelTemplate": "Page {current} of {total}",
+        "itemsPerPage": 6,
+        "items": [
+          {
+            "id": 1,
+            "title": "Traditional Gold Necklace",
+            "category": "Gold Jewellery",
+            "image": "/images/our-story/product2.webp"
+          },
+          {
+            "id": 2,
+            "title": "Diamond Solitaire Ring",
+            "category": "Diamond Jewellery",
+            "image": "/images/our-story/product3.webp"
+          },
+          {
+            "id": 3,
+            "title": "Diamond Drop Earrings",
+            "category": "Earrings",
+            "image": "/images/our-story/product4.webp"
+          },
+          {
+            "id": 4,
+            "title": "Diamond Tennis Bangles",
+            "category": "Bangles",
+            "image": "/images/our-story/product5.webp"
+          },
+          {
+            "id": 5,
+            "title": "Emerald Statement Ring",
+            "category": "Gemstone Jewellery",
+            "image": "/images/home/banner2.webp"
+          },
+          {
+            "id": 6,
+            "title": "Gold Pendant Necklace",
+            "category": "Necklaces",
+            "image": "/images/home/banner3.webp"
+          },
+          {
+            "id": 7,
+            "title": "Classic Gold Earrings",
+            "category": "Gold Jewellery",
+            "image": "/images/home/banner4.webp"
+          },
+          {
+            "id": 8,
+            "title": "Diamond Halo Ring",
+            "category": "Diamond Jewellery",
+            "image": "/images/home/banner2.webp"
+          },
+          {
+            "id": 9,
+            "title": "Elegant Pearl Earrings",
+            "category": "Earrings",
+            "image": "/images/collections/product1.webp"
+          },
+          {
+            "id": 10,
+            "title": "Gold Diamond Bracelet",
+            "category": "Bracelets",
+            "image": "/images/our-story/product2.webp"
+          },
+          {
+            "id": 11,
+            "title": "Ruby Gold Ring",
+            "category": "Gemstone Jewellery",
+            "image": "/images/our-story/product3.webp"
+          },
+          {
+            "id": 12,
+            "title": "Floral Diamond Pendant",
+            "category": "Necklaces",
+            "image": "/images/our-story/product4.webp"
+          },
+          {
+            "id": 13,
+            "title": "Royal Gold Necklace",
+            "category": "Gold Jewellery",
+            "image": "/images/our-story/product5.webp"
+          }
+        ]
+      },
+      "blog": {
+        "sectionEyebrow": "Our Blog",
+        "headingPrefix": "Latest",
+        "headingHighlight": "Jewellery",
+        "headingSuffix": " Insights",
+        "description": "Explore expert tips, trends and guides to help you choose the perfect jewellery for every occasion.",
+        "linkTemplate": "/blog",
+        "detailsHref": "/blog/blog-details",
+        "readLabelTemplate": "Read {title}",
+        "moreDetailsLabel": "More Details",
+        "paginationAriaLabel": "Blog pagination",
+        "previousPageLabel": "Previous page",
+        "goToPageLabelTemplate": "Go to page {page}",
+        "nextPageLabel": "Next page",
+        "showingLabel": "Showing",
+        "rangeSeparator": "–",
+        "ofLabel": "of",
+        "articlesLabel": "articles",
+        "postsPerPage": 6,
+        "posts": [
+          {
+            "id": 1,
+            "category": "Trends",
+            "title": "Latest Jewellery Trends You Need to Know in 2025",
+            "description": "Discover the top jewellery trends of 2025, from minimal designs to statement pieces, and find the perfect styles to elevate your look this season.",
+            "image": "/images/our-story/product2.webp",
+            "date": "JAN 20",
+            "year": "2025",
+            "slug": "latest-jewellery-trends"
+          },
+          {
+            "id": 2,
+            "category": "Bridal",
+            "title": "Bridal Jewellery Styling Tips for Your Special Day",
+            "description": "From traditional temple jewellery to modern diamond sets, explore expert styling tips to create a flawless bridal look for your big day.",
+            "image": "/images/our-story/product3.webp",
+            "date": "JAN 20",
+            "year": "2025",
+            "slug": "bridal-jewellery-styling"
+          },
+          {
+            "id": 3,
+            "category": "Guide",
+            "title": "Gold vs Diamond Jewellery – Which Is Right for You?",
+            "description": "Compare the beauty, value and benefits of gold and diamond jewellery to make an informed choice that suits your style and budget.",
+            "image": "/images/our-story/product4.webp",
+            "date": "JAN 20",
+            "year": "2025",
+            "slug": "gold-vs-diamond"
+          },
+          {
+            "id": 4,
+            "category": "Care Tips",
+            "title": "Jewellery Care Tips to Keep Your Pieces Shining",
+            "description": "Keep your jewellery beautiful for years with these simple yet effective care tips. Learn how to clean, store and maintain your precious pieces.",
+            "image": "/images/our-story/product5.webp",
+            "date": "JAN 20",
+            "year": "2025",
+            "slug": "jewellery-care-tips"
+          },
+          {
+            "id": 5,
+            "category": "Traditional",
+            "title": "Traditional Jewellery Designs That Never Go Out of Style",
+            "description": "Explore timeless traditional jewellery designs that celebrate heritage, craftsmanship and elegance, perfect for every occasion.",
+            "image": "/images/home/banner2.webp",
+            "date": "JAN 20",
+            "year": "2025",
+            "slug": "traditional-jewellery-designs"
+          },
+          {
+            "id": 6,
+            "category": "Buying Guide",
+            "title": "How to Choose the Perfect Jewellery for Any Occasion",
+            "description": "Find the right jewellery for weddings, parties, office wear and daily use with our expert buying guide. Learn what to consider for every occasion.",
+            "image": "/images/home/banner3.webp",
+            "date": "JAN 20",
+            "year": "2025",
+            "slug": "choose-perfect-jewellery"
+          },
+          {
+            "id": 7,
+            "category": "Diamond Guide",
+            "title": "How to Choose the Perfect Diamond",
+            "description": "Understand the four Cs of diamonds and discover what to look for when choosing a beautiful piece for your collection.",
+            "image": "/images/home/banner4.webp",
+            "date": "JAN 20",
+            "year": "2025",
+            "slug": "perfect-diamond-guide"
+          },
+          {
+            "id": 8,
+            "category": "Gold Guide",
+            "title": "Understanding Gold Purity Before You Buy",
+            "description": "Learn about gold purity, karats and hallmarks so you can choose jewellery with confidence and clarity.",
+            "image": "/images/our-story/product2.webp",
+            "date": "JAN 20",
+            "year": "2025",
+            "slug": "understanding-gold-purity"
+          },
+          {
+            "id": 9,
+            "category": "Style Guide",
+            "title": "Everyday Jewellery That Feels Effortlessly Elegant",
+            "description": "Explore versatile necklaces, earrings and bracelets that bring understated elegance to your everyday outfits.",
+            "image": "/images/our-story/product3.webp",
+            "date": "JAN 20",
+            "year": "2025",
+            "slug": "everyday-jewellery"
+          },
+          {
+            "id": 10,
+            "category": "Bridal Guide",
+            "title": "A Guide to Choosing Your Wedding Necklace",
+            "description": "Find the right necklace for your neckline, wedding outfit and personal style with these timeless bridal styling ideas.",
+            "image": "/images/our-story/product4.webp",
+            "date": "JAN 20",
+            "year": "2025",
+            "slug": "wedding-necklace-guide"
+          },
+          {
+            "id": 11,
+            "category": "Inspiration",
+            "title": "Finding Your Signature Jewellery Style",
+            "description": "Discover how to build a jewellery collection that reflects your personality, preferences and favourite occasions.",
+            "image": "/images/our-story/product2.webp",
+            "date": "JAN 20",
+            "year": "2025",
+            "slug": "signature-jewellery-style"
+          }
+        ]
+      },
+      "blogDetails": {
+        "hero": {
+          "breadcrumbLabel": "Breadcrumb",
+          "image": {
+            "src": "/images/hero.webp",
+            "alt": "Elegant fine jewellery with gold bracelets and diamond rings"
+          },
+          "heading": "Blog Detail",
+          "homeLabel": "Home",
+          "homeHref": "/",
+          "currentLabel": "Blog Detail"
+        },
+        "eyebrow": "Trends",
+        "headingFirst": "Simply Tips for ",
+        "headingHighlight": "Beauty",
+        "dateTime": "2025-01-20",
+        "dateLabel": "JAN 20, 2025",
+        "introduction": "Beauty is not just about looking good. It's about feeling confident and expressing your unique style. With the right care and mindful choices, you can keep your jewellery shining for years. In this article, we're sharing simple yet effective tips that will help you maintain the beauty and brilliance of your favourite pieces.",
+        "image": {
+          "src": "/images/home/ValentineDay-Gift.webp",
+          "alt": "Elegant jewellery styling with delicate gemstone rings"
+        },
+        "quotation": "Jewellery adds a touch of elegance to every moment. With the right care and styling, you can keep your favourite pieces looking beautiful for years to come. These simple tips will help you maintain their shine, protect their quality and make them a long-lasting part of your collection.",
+        "tips": [
+          {
+            "number": "01.",
+            "title": "Keep Your Jewellery Clean",
+            "paragraphs": [
+              "Regular cleaning helps maintain the natural shine of your jewellery. Use a soft, lint-free cloth to gently wipe your pieces after wearing them. For a deeper clean, use a mild jewellery cleaner or lukewarm water with a few drops of gentle soap. Avoid harsh chemicals that can damage delicate stones and metals."
+            ]
+          },
+          {
+            "number": "02.",
+            "title": "Store Them Properly",
+            "paragraphs": [
+              "Always store your jewellery in a soft-lined jewellery box or individual pouches to prevent scratches and tangling. Keep different pieces separate, especially those with gemstones or delicate designs. Proper storage not only keeps them safe but also helps maintain their brilliance for longer."
+            ]
+          },
+          {
+            "number": "03.",
+            "title": "Avoid Exposure to Harsh Elements",
+            "paragraphs": [
+              "Remove your jewellery before swimming, exercising or using household cleaning products. Exposure to chlorine, sweat, perfumes and harsh chemicals can dull the shine and damage the metal or gemstones. Putting them on after your skincare and makeup routine is a good habit."
+            ]
+          },
+          {
+            "number": "04.",
+            "title": "Get Professional Check-ups",
+            "paragraphs": [
+              "For valuable or frequently worn pieces, it's a good idea to get them checked by a professional jeweller once in a while. They can inspect the settings, clean them thoroughly and ensure that your jewellery remains in perfect condition.",
+              "Following these simple tips will help you keep your jewellery as beautiful as the day you bought it. A little care goes a long way in preserving the shine, quality and sentimental value of your favourite pieces, so you can enjoy them for many years to come."
+            ]
+          }
+        ]
+      },
+      "enquiryNow": {
+        "hero": {
+          "breadcrumbLabel": "Breadcrumb",
+          "image": {
+            "src": "/images/hero.webp",
+            "alt": "Elegant fine jewellery with gold bracelets and diamond rings"
+          },
+          "heading": "Enquiry Now",
+          "homeLabel": "Home",
+          "homeHref": "/",
+          "currentLabel": "Enquiry Now"
+        },
+        "section": {
+          "image": {
+            "src": "/images/collections/product1.webp",
+            "alt": "Elegant diamond ring in warm golden light"
+          },
+          "benefitsHeader": {
+            "eyebrow": "The VÉLORA Promise",
+            "title": "Why Choose VÉLORA?",
+            "description": "Every piece tells a story. We help you find or create jewelry that makes yours unforgettable."
+          },
+          "benefits": [
+            {
+              "icon": "UserRound",
+              "title": "Personalized Guidance",
+              "description": "Get expert advice from our jewelry consultants."
+            },
+            {
+              "icon": "Gem",
+              "title": "Custom Designs",
+              "description": "Turn your unique ideas into reality."
+            },
+            {
+              "icon": "ShieldCheck",
+              "title": "Trusted Quality",
+              "description": "Quality craftsmanship and carefully selected materials."
+            },
+            {
+              "icon": "BadgeCheck",
+              "title": "Dedicated Support",
+              "description": "We're here for you, every step of the way."
+            }
+          ],
+          "form": {
+            "eyebrow": "Let's Create Something Special",
+            "title": "Enquiry Form",
+            "description": "Fill in the details below and our team will get back to you soon.",
+            "fields": {
+              "fullName": {
+                "label": "Full Name",
+                "placeholder": "Enter your full name"
+              },
+              "email": {
+                "label": "Email Address",
+                "placeholder": "you@example.com"
+              },
+              "phone": {
+                "label": "Phone Number",
+                "placeholder": "Enter your phone number"
+              },
+              "interest": {
+                "label": "Select Interest",
+                "placeholder": "Select an option",
+                "options": [
+                  "Engagement Rings",
+                  "Diamond Jewelry",
+                  "Necklaces",
+                  "Earrings",
+                  "Bracelets",
+                  "Custom Jewelry Design",
+                  "Other Enquiry"
+                ]
+              },
+              "message": {
+                "label": "Message",
+                "placeholder": "Tell us about your enquiry...",
+                "maxLength": 3000,
+                "counterSeparator": "/"
+              }
+            },
+            "status": {
+              "success": "Your enquiry has been submitted successfully.",
+              "error": "We couldn't submit your enquiry. Please try again.",
+              "requestError": "Unable to submit enquiry."
+            },
+            "submit": {
+              "label": "Submit Enquiry",
+              "submitting": "Submitting..."
+            },
+            "privacyNotice": "Your information will be handled in accordance with our privacy policy."
+          }
+        }
+      },
+      "signatureCollections": {
+        "eyebrow": "THE VÉLORA SELECTION",
+        "title": "Our Signature Collections",
+        "viewAll": {
+          "label": "Our Collection",
+          "href": "/collections"
+        },
+        "collections": [
+          {
+            "name": "Rings",
+            "description": "Discover timeless rings",
+            "image": "/images/our-story/product2.webp",
+            "alt": "Elegant diamond ring in warm golden light",
+            "number": "01"
+          },
+          {
+            "name": "Necklaces",
+            "description": "Grace in every detail",
+            "image": "/images/home/banner2.webp",
+            "alt": "Elegant necklace with a delicate pendant",
+            "number": "02"
+          },
+          {
+            "name": "Earrings",
+            "description": "For every occasion",
+            "image": "/images/our-story/product4.webp",
+            "alt": "Statement earrings with sparkling stones",
+            "number": "03"
+          },
+          {
+            "name": "Bracelets",
+            "description": "Elegance that stays",
+            "image": "/images/about/banner1.webp",
+            "alt": "Gold bracelet from the VÉLORA collection",
+            "number": "04"
+          }
+        ]
+      }
+    },
+    "sections": {
+      "Site": {
+        "variants": {
+          "InsuranceSite1": {
+            "title": "JUREX - Law Firm",
+            "bgImage": "",
+            "alt": "Jurex Logo",
+            "name": "Jurex",
+            "description": "We provide trusted legal guidance to individuals, families, and businesses. Our experienced attorneys are committed to protecting your rights with integrity, professionalism.",
+            "favicon": "/favicon.webp",
+            "homeLinkLabel": "Jurex Home",
+            "logo": "/images/logo.webp",
+            "logoWhite": "/images/logo.webp",
+            "addressLines": [
+              "Lorem City Office,",
+              "Main Road, City"
+            ],
+            "emails": [
+              "info@domainname.com",
+              "info@domainname.com"
+            ],
+            "phones": [
+              "+1 123 456 789",
+              "+1 123 456 789"
+            ],
+            "callLabel": "Phone Number",
+            "bannerImage": "/images/legal-hero.webp",
+            "socials": [
+              {
+                "icon": "facebook",
+                "label": "Facebook",
+                "href": "https://facebook.com"
+              },
+              {
+                "icon": "instagram",
+                "label": "Instagram",
+                "href": "https://instagram.com"
+              },
+              {
+                "icon": "linkedin",
+                "label": "LinkedIn",
+                "href": "https://linkedin.com"
+              },
+              {
+                "icon": "x",
+                "label": "X",
+                "href": "https://x.com"
+              }
+            ],
+            "hours": [
+              {
+                "days": "",
+                "daysShort": "",
+                "time": ""
+              },
+              {
+                "days": "",
+                "daysShort": "",
+                "time": ""
+              }
+            ]
+          }
+        }
+      },
+      "Header": {
+        "variants": {
+          "InsuranceHeader1": {
+            "links": [
+              {
+                "label": "Home",
+                "href": "#home"
+              },
+              {
+                "label": "About Us",
+                "href": "#about"
+              },
+              {
+                "label": "Services",
+                "href": "#services",
+                "dropdown": false
+              },
+              {
+                "label": "Why Choose Us",
+                "href": "#why-choose-us"
+              },
+              {
+                "label": "Our Team",
+                "href": "#teams"
+              },
+              {
+                "label": "Testimonials",
+                "href": "#testimonials"
+              }
+            ],
+            "button": {
+              "label": "Book A Consultation",
+              "href": "#contact"
+            },
+            "menuLabels": {
+              "open": "Open menu",
+              "close": "Close menu"
+            }
+          }
+        }
+      },
+      "Hero": {
+        "variants": {
+          "InsuranceHero1": {
+            "slides": [
+              {
+                "eyebrow": "LEAVE COURT TO US",
+                "title": [
+                  "The Legal Advice",
+                  "Need Phone Call",
+                  "Away."
+                ],
+                "text": "Experienced attorneys are just a call away, ready to provide guidance on personal, business.",
+                "mobileText": "Experienced attorneys are just a call away, ready to provide guidance on personal and business matters.",
+                "image": "/images/legal-hero.webp",
+                "imageAlt": "Lady Justice statue representing legal excellence",
+                "decorativeArrow": "/images/arrow1.webp",
+                "decorativeLeaf": "/images/leaf-decoration.webp",
+                "experienceValue": "25",
+                "experienceLabel": "Years",
+                "firmLabel": "LAW FIRM",
+                "decorativeArrowAlt": "uprightarrow",
+                "experienceBadgeLabel": "Years of Excellence"
+              },
+              {
+                "eyebrow": "LEAVE COURT TO US",
+                "title": [
+                  "The Legal Advice",
+                  "Need Phone Call",
+                  "Away."
+                ],
+                "text": "Experienced attorneys are just a call away, ready to provide guidance on personal, business.",
+                "mobileText": "Experienced attorneys are just a call away, ready to provide guidance on personal and business matters.",
+                "image": "/images/legal-hero.webp",
+                "imageAlt": "Lady Justice statue representing legal excellence",
+                "decorativeArrow": "/images/arrow1.webp",
+                "decorativeLeaf": "/images/leaf-decoration.webp",
+                "experienceValue": "25",
+                "experienceLabel": "Years",
+                "firmLabel": "LAW FIRM",
+                "decorativeArrowAlt": "uprightarrow",
+                "experienceBadgeLabel": "Years of Excellence"
+              },
+              {
+                "eyebrow": "LEAVE COURT TO US",
+                "title": [
+                  "The Legal Advice",
+                  "Need Phone Call",
+                  "Away."
+                ],
+                "text": "Experienced attorneys are just a call away, ready to provide guidance on personal, business.",
+                "mobileText": "Experienced attorneys are just a call away, ready to provide guidance on personal and business matters.",
+                "image": "/images/legal-hero.webp",
+                "imageAlt": "Lady Justice statue representing legal excellence",
+                "decorativeArrow": "/images/arrow1.webp",
+                "decorativeLeaf": "/images/leaf-decoration.webp",
+                "experienceValue": "25",
+                "experienceLabel": "Years",
+                "firmLabel": "LAW FIRM",
+                "decorativeArrowAlt": "uprightarrow",
+                "experienceBadgeLabel": "Years of Excellence"
+              }
+            ]
+          }
+        }
+      },
+      "Highlights": {
+        "variants": {
+          "InsuranceHighlights1": {
+            "separator": "*",
+            "items": [
+              {
+                "icon": "shield-check",
+                "title": "Trusted",
+                "text": "Representation"
+              },
+              {
+                "icon": "heart-pulse",
+                "title": "Proven",
+                "text": "Results"
+              },
+              {
+                "icon": "home",
+                "title": "Personalized Legal",
+                "text": "Support"
+              },
+              {
+                "icon": "car",
+                "title": "Free",
+                "text": "Consultation"
+              },
+              {
+                "icon": "plane",
+                "title": "Client Focused",
+                "text": "Approach"
+              }
+            ]
+          }
+        }
+      },
+      "About": {
+        "variants": {
+          "InsuranceAbout1": {
+            "eyebrow": "About Our Attorney",
+            "title": "Experience, integrity,",
+            "highlight": "and results you trust",
+            "mainImage": "/images/attorney.webp",
+            "mainImageAlt": "Experienced Jurex female attorney in her law office",
+            "awardIcon": "/images/award-icon.webp",
+            "awardIconAlt": "Award Icon",
+            "familyImage": "",
+            "familyImageAlt": "",
+            "homeText": "With years of legal experience, unwavering integrity, and a commitment to we trusted guidance and dedicated representation for every client and every case.",
+            "experience": {
+              "value": "25+",
+              "label": [
+                "Years of",
+                "Experience"
+              ]
+            },
+            "points": [
+              {
+                "icon": "shield-check",
+                "percentage": 86,
+                "title": "Personalized Legal Strategy",
+                "text": "We develop personalized legal strategies tailored to your unique circumstances."
+              },
+              {
+                "icon": "users-three",
+                "percentage": 74,
+                "title": "Trusted Client Representation",
+                "text": "We provide dedicated representation, protecting your rights and securing your interests."
+              }
+            ],
+            "button": {
+              "label": "About Us",
+              "href": "#about"
+            },
+            "attorneys": [
+              {
+                "image": "/images/emily-carter.webp",
+                "alt": "Jurex attorney 1"
+              },
+              {
+                "image": "/images/daniel-brooks.webp",
+                "alt": "Jurex attorney 2"
+              },
+              {
+                "image": "/images/customer-michel.webp",
+                "alt": "Jurex attorney 3"
+              }
+            ],
+            "reviewTitle": "Our Trusted Attorney",
+            "reviewCount": "(1000+ review)",
+            "rating": 5,
+            "pageParagraphs": [
+              "With years of legal experience, unwavering integrity, and a commitment to we trusted guidance and dedicated representation for every client and every case.",
+              "We provide trusted legal guidance to individuals, families, and businesses.",
+              "Our experienced attorneys are committed to protecting your rights with integrity, professionalism.",
+              "Clients trust our legal expertise because we combine years of experience, personalized attention, and strategic advocacy to protect their rights."
+            ]
+          }
+        }
+      },
+      "WhyChooseUs": {
+        "variants": {
+          "InsuranceWhyChooseUs1": {
+            "eyebrow": "Why Choose Us",
+            "title": "Why clients trust our legal",
+            "titleLine2": "",
+            "highlight": "",
+            "text": "Clients trust our legal expertise because we combine years of experience, personalized attention, and strategic advocacy to protect their rights.",
+            "image": "/images/why-choose-image.webp",
+            "imageAlt": "Lady Justice representing fairness and legal integrity",
+            "desktopImageAlt": "Lady Justice statue in a courthouse",
+            "items": [
+              {
+                "icon": "shield-check",
+                "title": [
+                  "Experienced Legal",
+                  "Professionals"
+                ],
+                "text": [
+                  "We develop personalized legal",
+                  "strategies tailored to your",
+                  "unique circumstances."
+                ]
+              },
+              {
+                "icon": "users-three",
+                "title": [
+                  "Experienced Legal",
+                  "Professionals"
+                ],
+                "text": [
+                  "We develop personalized legal",
+                  "strategies tailored to your",
+                  "unique circumstances."
+                ]
+              },
+              {
+                "icon": "file-text",
+                "title": [
+                  "Courtroom",
+                  "Experience"
+                ],
+                "text": [
+                  "We develop personalized legal",
+                  "strategies tailored to your",
+                  "unique circumstances."
+                ]
+              },
+              {
+                "icon": "hand-coins",
+                "title": [
+                  "Affordable",
+                  "Consultation"
+                ],
+                "text": [
+                  "We develop personalized legal",
+                  "strategies tailored to your",
+                  "unique circumstances."
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "Services": {
+        "variants": {
+          "JurexServices1": {
+            "eyebrow": "Our Services",
+            "title": "Strategic legal services",
+            "description": "We provide strategic legal services tailored to your unique needs, combining experience, careful planning, and dedicated representation to protect your rights.",
+            "learnMore": "Learn More",
+            "itemHref": "#contact",
+            "ariaLabelTemplate": "Learn more about {title}",
+            "items": [
+              {
+                "title": "Family Legal Matters",
+                "description": "We provide compassionate legal guidance for divorce, adoption with confidence.",
+                "icon": "scale"
+              },
+              {
+                "title": "Personal Injury Claims",
+                "description": "We provide compassionate legal guidance for accident claims and personal injury cases.",
+                "icon": "landmark"
+              },
+              {
+                "title": "Corporate Legal Advisory",
+                "description": "We provide strategic legal advice to businesses, ensuring growth and legal protection.",
+                "icon": "users"
+              },
+              {
+                "title": "Civil Litigation Services",
+                "description": "We provide dedicated representation in civil disputes, protecting your rights and interests.",
+                "icon": "gavel"
+              },
+              {
+                "title": "Business Law Solutions",
+                "description": "Expert legal assistance for contracts, business transactions and corporate matters.",
+                "icon": "briefcase"
+              },
+              {
+                "title": "Legal Protection Services",
+                "description": "Reliable legal support to safeguard your rights, assets and personal interests.",
+                "icon": "shield"
+              }
+            ]
+          }
+        }
+      },
+      "Team": {
+        "variants": {
+          "JurexTeam1": {
+            "eyebrow": "Our Team",
+            "title": "Experienced Legal Professionals",
+            "titleLine2": "Dedicated To",
+            "highlight": "Your Success",
+            "previousLabel": "Previous team members",
+            "nextLabel": "Next team members",
+            "slideLabelTemplate": "Show team slide {number}",
+            "socials": [
+              {
+                "label": "Facebook",
+                "key": "facebook",
+                "icon": "facebook"
+              },
+              {
+                "label": "X",
+                "key": "twitter",
+                "icon": "x"
+              },
+              {
+                "label": "LinkedIn",
+                "key": "linkedin",
+                "icon": "linkedin"
+              },
+              {
+                "label": "Instagram",
+                "key": "instagram",
+                "icon": "instagram"
+              }
+            ],
+            "members": [
+              {
+                "id": 1,
+                "name": "Sarah Mitchell",
+                "role": "Senior Attorney",
+                "image": "/images/team-01.webp",
+                "facebook": "#",
+                "twitter": "#",
+                "linkedin": "#",
+                "instagram": "#"
+              },
+              {
+                "id": 2,
+                "name": "James Anderson",
+                "role": "Managing Partner",
+                "image": "/images/team-02.webp",
+                "facebook": "#",
+                "twitter": "#",
+                "linkedin": "#",
+                "instagram": "#"
+              },
+              {
+                "id": 3,
+                "name": "Thomas Anderson",
+                "role": "Paralegal",
+                "image": "/images/team-03.webp",
+                "facebook": "#",
+                "twitter": "#",
+                "linkedin": "#",
+                "instagram": "#"
+              },
+              {
+                "id": 4,
+                "name": "Michael Carter",
+                "role": "Corporate Lawyer",
+                "image": "/images/team-04.webp",
+                "facebook": "#",
+                "twitter": "#",
+                "linkedin": "#",
+                "instagram": "#"
+              },
+              {
+                "id": 5,
+                "name": "Emily Johnson",
+                "role": "Family Law Attorney",
+                "image": "/images/hero-image.webp",
+                "facebook": "#",
+                "twitter": "#",
+                "linkedin": "#",
+                "instagram": "#"
+              },
+              {
+                "id": 6,
+                "name": "David Wilson",
+                "role": "Legal Consultant",
+                "image": "/images/customer-william.webp",
+                "facebook": "#",
+                "twitter": "#",
+                "linkedin": "#",
+                "instagram": "#"
+              }
+            ]
+          }
+        }
+      },
+      "Plans": {
+        "variants": {
+          "InsurancePlans1": {
+            "eyebrow": "Our Insurance Plans",
+            "title": "Protection for",
+            "highlight": "Every Stage of Life",
+            "text": "Explore our comprehensive range of insurance plans designed to keep you and your loved ones secure.",
+            "buttonLabel": "Learn More",
+            "items": [
+              {
+                "slug": "life-insurance",
+                "title": "Life Insurance",
+                "icon": "heart-pulse",
+                "homeIcon": "heart-pulse",
+                "text": "Financial security for your loved ones, today and always.",
+                "lines": [
+                  "Financial security for your loved",
+                  "ones, today and always."
+                ],
+                "homeText": [
+                  "Financial security",
+                  "for your loved ones,",
+                  "today and always."
+                ],
+                "image": "/images/life-insurance.webp",
+                "homeImage": "/images/plan-life.webp",
+                "detailImage": "/images/plan-detail-life.webp",
+                "relatedText": [
+                  "Financial security",
+                  "for your loved ones."
+                ],
+                "overview": [
+                  "Life insurance is a financial safety net that provides protection to your family in the event of an unforeseen situation. It ensures that your loved ones remain financially secure and can continue to meet their needs, even in your absence.",
+                  "With flexible plans and customizable coverage options, life insurance helps you plan for a more stable and worry-free future."
+                ]
+              },
+              {
+                "slug": "health-insurance",
+                "title": "Health Insurance",
+                "icon": "briefcase-medical",
+                "homeIcon": "heart-pulse",
+                "text": "Quality healthcare coverage for a healthier tomorrow.",
+                "lines": [
+                  "Quality healthcare coverage",
+                  "for a healthier tomorrow."
+                ],
+                "homeText": [
+                  "Quality healthcare",
+                  "coverage for a healthier",
+                  "tomorrow."
+                ],
+                "image": "/images/health-insurance.webp",
+                "homeImage": "/images/plan-health.webp",
+                "thumb": "/images/related-health.webp",
+                "relatedText": [
+                  "Quality healthcare",
+                  "for a healthier tomorrow."
+                ],
+                "overview": [
+                  "Health insurance covers your medical expenses when you need care the most. It protects your savings from the rising cost of hospitalisation, treatments and medicines, so you can focus on getting better.",
+                  "With flexible plans and customizable coverage options, health insurance helps you and your family stay prepared for every medical need."
+                ]
+              },
+              {
+                "slug": "home-insurance",
+                "title": "Home Insurance",
+                "icon": "home",
+                "homeIcon": "home",
+                "text": "Protect your home and belongings from unforeseen events.",
+                "lines": [
+                  "Protect your home and",
+                  "belongings from unforeseen",
+                  "events."
+                ],
+                "homeText": [
+                  "Protect your home",
+                  "and belongings from",
+                  "unforeseen events."
+                ],
+                "image": "/images/home-insurance.webp",
+                "homeImage": "/images/plan-home.webp",
+                "thumb": "/images/related-home.webp",
+                "relatedText": [
+                  "Protect your home",
+                  "and belongings."
+                ],
+                "overview": [
+                  "Home insurance safeguards your house and everything inside it against unforeseen events such as fire, theft and natural calamities. It ensures that the place you call home stays protected at all times.",
+                  "With flexible plans and customizable coverage options, home insurance gives you complete peace of mind for your most valuable asset."
+                ]
+              },
+              {
+                "slug": "motor-insurance",
+                "title": "Motor Insurance",
+                "icon": "car",
+                "homeIcon": "car",
+                "text": "Stay protected on every journey with comprehensive cover.",
+                "lines": [
+                  "Stay protected on every",
+                  "journey with comprehensive",
+                  "cover."
+                ],
+                "homeText": [
+                  "Stay protected on",
+                  "every journey with",
+                  "comprehensive cover."
+                ],
+                "image": "/images/motor-insurance.webp",
+                "homeImage": "/images/plan-motor.webp",
+                "thumb": "/images/related-motor.webp",
+                "relatedText": [
+                  "Stay protected on",
+                  "every journey."
+                ],
+                "overview": [
+                  "Motor insurance protects you and your vehicle against accidents, theft and third-party liabilities. It keeps you covered on every journey, whether it is a short drive or a long road trip.",
+                  "With flexible plans and customizable coverage options, motor insurance lets you drive with complete confidence."
+                ]
+              },
+              {
+                "slug": "travel-insurance",
+                "title": "Travel Insurance",
+                "icon": "plane",
+                "homeIcon": "plane",
+                "text": "Travel with confidence and enjoy worry-free journeys worldwide.",
+                "lines": [
+                  "Travel with confidence and",
+                  "enjoy worry-free journeys",
+                  "worldwide."
+                ],
+                "homeText": [
+                  "Travel with confidence",
+                  "and enjoy worry-free",
+                  "journeys worldwide."
+                ],
+                "image": "/images/travel-insurance.webp",
+                "homeImage": "/images/plan-travel.webp",
+                "thumb": "/images/related-travel.webp",
+                "relatedText": [
+                  "Travel with confidence",
+                  "worldwide."
+                ],
+                "overview": [
+                  "Travel insurance protects you from unexpected events during your trip, such as medical emergencies, flight delays, lost baggage and trip cancellations. It lets you explore the world without worry.",
+                  "With flexible plans and customizable coverage options, travel insurance keeps every journey safe and stress-free."
+                ]
+              },
+              {
+                "slug": "business-insurance",
+                "title": "Business Insurance",
+                "icon": "briefcase",
+                "homeIcon": "briefcase",
+                "text": "Tailored solutions to protect your business and ensure continuity.",
+                "lines": [
+                  "Tailored solutions to protect",
+                  "your business and ensure",
+                  "continuity."
+                ],
+                "homeText": [
+                  "Tailored solutions to",
+                  "protect your business",
+                  "and ensure continuity."
+                ],
+                "image": "/images/business-insurance.webp",
+                "homeImage": "/images/business-insurance.webp",
+                "relatedText": [
+                  "Protect your business",
+                  "and ensure continuity."
+                ],
+                "overview": [
+                  "Business insurance protects your company against financial losses caused by unexpected events such as property damage, liability claims and business interruptions. It keeps your operations running smoothly.",
+                  "With flexible plans and customizable coverage options, business insurance helps you grow with confidence and continuity."
+                ]
+              },
+              {
+                "slug": "child-insurance",
+                "title": "Child Insurance",
+                "icon": "users-three",
+                "homeIcon": "users-three",
+                "text": "Secure your child’s dreams with a strong financial foundation.",
+                "lines": [
+                  "Secure your child’s dreams",
+                  "with a strong financial",
+                  "foundation."
+                ],
+                "homeText": [
+                  "Secure your child’s",
+                  "dreams with a strong",
+                  "financial foundation."
+                ],
+                "image": "/images/child-insurance.webp",
+                "homeImage": "/images/child-insurance.webp",
+                "relatedText": [
+                  "Secure your child’s",
+                  "dreams."
+                ],
+                "overview": [
+                  "Child insurance helps you build a strong financial foundation for your child’s education, career and important milestones. It ensures their dreams stay protected, no matter what life brings.",
+                  "With flexible plans and customizable coverage options, child insurance helps you plan a brighter and more secure future for your little one."
+                ]
+              },
+              {
+                "slug": "retirement-plans",
+                "title": "Retirement Plans",
+                "icon": "hand-coins",
+                "homeIcon": "hand-coins",
+                "text": "Plan today for a financially independent and worry-free tomorrow.",
+                "lines": [
+                  "Plan today for a financially",
+                  "independent and worry-free",
+                  "tomorrow."
+                ],
+                "homeText": [
+                  "Plan today for a",
+                  "financially independent",
+                  "tomorrow."
+                ],
+                "image": "/images/retirement-plans.webp",
+                "homeImage": "/images/retirement-plans.webp",
+                "relatedText": [
+                  "Plan today for a",
+                  "worry-free tomorrow."
+                ],
+                "overview": [
+                  "Retirement plans help you build a steady income for your golden years. They ensure that you stay financially independent and continue to enjoy the lifestyle you have worked hard for.",
+                  "With flexible plans and customizable coverage options, retirement plans help you look forward to a stable and worry-free future."
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "PlanDetail": {
+        "variants": {
+          "InsurancePlanDetail1": {
+            "bannerTitle": "Insurance Plan Detail",
+            "overviewEyebrow": "Overview",
+            "overviewTitle": "What is",
+            "featuresEyebrow": "Key Features",
+            "featuresTitle": "Features of Our",
+            "featuresSuffix": "Plans",
+            "features": [
+              {
+                "icon": "shield-check",
+                "title": "Financial Security",
+                "text": [
+                  "Protect your loved",
+                  "ones’ future."
+                ]
+              },
+              {
+                "icon": "coins",
+                "title": "Flexible Plans",
+                "text": [
+                  "Choose coverage",
+                  "as per your needs."
+                ]
+              },
+              {
+                "icon": "heart-pulse",
+                "title": "Tax Benefits",
+                "text": [
+                  "Avail attractive",
+                  "tax advantages."
+                ]
+              },
+              {
+                "icon": "file-text",
+                "title": "Customizable Coverage",
+                "text": [
+                  "Plans designed to",
+                  "fit your goals."
+                ]
+              }
+            ],
+            "whyEyebrow": "Why Choose Us",
+            "whyTitle": "Why Choose Our",
+            "whySuffix": "Plan?",
+            "why": [
+              {
+                "icon": "users-three",
+                "title": "Trusted by Thousands",
+                "text": "Backed by years of experience and a strong customer base."
+              },
+              {
+                "icon": "headset",
+                "title": "Expert Guidance",
+                "text": "Get personalized advice from our insurance experts."
+              },
+              {
+                "icon": "hand-coins",
+                "title": "Affordable Options",
+                "text": "Plans available for every budget and lifestyle."
+              },
+              {
+                "icon": "shield-check",
+                "title": "Hassle-Free Process",
+                "text": "Simple documentation and quick policy issuance."
+              }
+            ],
+            "formTitle": "Enquire Now",
+            "formText": "Get the best {plan} plan for your needs. Fill out the form and we’ll get back to you shortly.",
+            "relatedTitle": "Related Insurance Plans"
+          }
+        }
+      },
+      "Process": {
+        "variants": {
+          "InsuranceProcess1": {
+            "eyebrow": "How It Works",
+            "title": "A Simple Process",
+            "highlight": "for Complete Protection",
+            "text": "Getting insured with Surevia is quick, easy and hassle-free. Follow these simple steps and secure your future with the right insurance plan.",
+            "button": {
+              "label": "Contact Us",
+              "href": "/contact-us"
+            },
+            "steps": [
+              {
+                "icon": "file-search",
+                "title": "Explore Options",
+                "text": [
+                  "Browse our insurance",
+                  "plans and choose the",
+                  "one that fits your",
+                  "needs."
+                ]
+              },
+              {
+                "icon": "file-user",
+                "title": "Share Your Details",
+                "text": [
+                  "Provide your basic",
+                  "information securely",
+                  "and quickly."
+                ]
+              },
+              {
+                "icon": "file-check",
+                "title": "Get a Tailored Plan",
+                "text": [
+                  "Receive a customized",
+                  "plan as per your",
+                  "requirements with",
+                  "clear terms."
+                ]
+              },
+              {
+                "icon": "shield-check",
+                "title": "Stay Protected",
+                "text": [
+                  "Complete the process",
+                  "and enjoy financial",
+                  "security for a",
+                  "brighter tomorrow."
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "Stats": {
+        "variants": {
+          "InsuranceStats1": {
+            "items": [
+              {
+                "icon": "users-three",
+                "value": "25+",
+                "label": "Years of Experience"
+              },
+              {
+                "icon": "file-text",
+                "value": "86%",
+                "label": "Personalized Legal Strategy"
+              },
+              {
+                "icon": "shield-badge",
+                "value": "74%",
+                "label": "Trusted Client Representation"
+              },
+              {
+                "icon": "star",
+                "value": "1000+",
+                "label": "Client Reviews"
+              }
+            ]
+          }
+        }
+      },
+      "Testimonials": {
+        "variants": {
+          "InsuranceTestimonials1": {
+            "eyebrow": "Client Review",
+            "title": "Trusted by clients",
+            "highlight": "across every case",
+            "text": "Their positive experiences reflect our commitment to delivering personalized solutions, protecting their rights.",
+            "googleRating": "4.5",
+            "googleReviewCount": "(1000+ review)",
+            "ratingStars": 5,
+            "image": "/images/testimonial-image.webp",
+            "imageAlt": "Jurex experienced legal attorney",
+            "trustLabel": "Trusted Legal Professionals",
+            "previousLabel": "Previous review",
+            "nextLabel": "Next review",
+            "paginationLabelTemplate": "Show review {number}",
+            "awards": [
+              {
+                "image": "/images/award-img-2.webp",
+                "alt": "Award for legal excellence"
+              },
+              {
+                "image": "/images/award-img-1.webp",
+                "alt": "Award for outstanding legal services"
+              },
+              {
+                "image": "/images/award-img-3.webp",
+                "alt": "Award for professional excellence"
+              },
+              {
+                "image": "/images/award-img-4.webp",
+                "alt": "Award for client satisfaction"
+              }
+            ],
+            "items": [
+              {
+                "name": "Daniel Thompson",
+                "city": "",
+                "role": "Business Owner",
+                "rating": 5,
+                "image": "/images/daniel-brooks.webp",
+                "quote": "The attorneys handled my case with professionalism and kept me informed throughout the process. I couldn't have asked for better legal representation. Their team provided clear legal advice and achieved."
+              },
+              {
+                "name": "Sarah Williams",
+                "city": "",
+                "role": "Entrepreneur",
+                "rating": 5,
+                "image": "/images/emily-carter.webp",
+                "quote": "An exceptional legal team that genuinely cares about its clients. Their attention to detail, professional guidance, and dedication made the entire process smooth and stress-free."
+              },
+              {
+                "name": "Michael Anderson",
+                "city": "",
+                "role": "Corporate Director",
+                "rating": 5,
+                "image": "/images/customer-theresa.webp",
+                "quote": "From our first consultation to the final resolution, the team demonstrated outstanding expertise and commitment. I highly recommend their legal services."
+              }
+            ]
+          }
+        }
+      },
+      "Cta": {
+        "variants": {
+          "InsuranceCta1": {
+            "eyebrow": "Book A Consultation",
+            "title": [
+              "Trusted Legal",
+              "Guidance"
+            ],
+            "text": "We provide trusted legal guidance to individuals, families, and businesses. Our experienced attorneys are committed to protecting your rights with integrity, professionalism.",
+            "image": "/images/legal-hero.webp",
+            "button": {
+              "label": "Book A Consultation",
+              "href": "#contact"
+            }
+          }
+        }
+      },
+      "Blog": {
+        "variants": {
+          "InsuranceBlog1": {
+            "eyebrow": "Our Latest Blogs",
+            "title": "Insights & Tips for a",
+            "highlight": "Safer Tomorrow",
+            "text": "Expert advice, helpful guides and the latest updates from the world of insurance.",
+            "buttonLabel": "Read More",
+            "homeCount": 3,
+            "categoryLabel": "Showing posts in",
+            "allPostsLabel": "View all posts",
+            "posts": [
+              {
+                "slug": "how-life-insurance-secures-your-familys-future",
+                "category": "Life Insurance",
+                "date": "2026-08-15",
+                "title": "How Life Insurance Secures Your Family’s Future",
+                "titleLines": [
+                  "How Life Insurance Secures",
+                  "Your Family’s Future"
+                ],
+                "text": "Discover how life insurance provides financial stability and peace of mind for your loved ones during uncertain times.",
+                "image": "/images/blog-1.webp",
+                "detail": {
+                  "image": "/images/blog-detail.webp",
+                  "imageAlt": "Hands sheltering a paper family",
+                  "comments": 3,
+                  "intro": "Life insurance is one of the simplest ways to make sure the people who depend on you stay financially secure, even if you are no longer there to provide for them. It turns an uncertain future into a plan your family can rely on.",
+                  "sections": [
+                    {
+                      "title": "1. Replace Lost",
+                      "highlight": "Income",
+                      "text": "If your family relies on your earnings, a life cover pays out a lump sum or regular income that helps them meet everyday expenses such as rent, groceries, and school fees without disrupting the life they are used to."
+                    },
+                    {
+                      "title": "2. Clear Loans and",
+                      "highlight": "Liabilities",
+                      "text": "Home loans, car loans, and other debts do not disappear with you. The right sum assured lets your family settle outstanding liabilities instead of inheriting them at the most difficult time."
+                    },
+                    {
+                      "title": "3. Protect Long-Term",
+                      "highlight": "Goals",
+                      "text": "From your child’s higher education to your partner’s retirement, the goals you are saving for today can stay on track. Choose a cover amount and policy term that match the milestones you want to protect."
+                    }
+                  ],
+                  "tip": {
+                    "title": "Tip: Start Early",
+                    "text": "Premiums are usually lower when you are younger and healthier, so buying life cover early can lock in protection at a more affordable cost."
+                  }
+                }
+              },
+              {
+                "slug": "why-health-insurance-is-essential-for-everyone",
+                "category": "Health Insurance",
+                "date": "2026-08-12",
+                "title": "Why Health Insurance is Essential for Everyone",
+                "titleLines": [
+                  "Why Health Insurance is",
+                  "Essential for Everyone"
+                ],
+                "text": "Understand the key benefits of health insurance and how it helps you stay prepared for unexpected medical expenses.",
+                "image": "/images/blog-2.webp",
+                "detail": {
+                  "image": "/images/blog-2.webp",
+                  "imageAlt": "Doctor talking with a patient at a desk",
+                  "comments": 5,
+                  "intro": "A medical emergency rarely gives notice, and the cost of treatment can strain even careful savings. Health insurance lets you focus on recovery rather than on how the bills will be paid.",
+                  "sections": [
+                    {
+                      "title": "1. Manage Rising",
+                      "highlight": "Medical Costs",
+                      "text": "Hospital stays, surgeries, and diagnostic tests become more expensive every year. A health plan covers a large share of these costs so that one illness does not undo years of saving."
+                    },
+                    {
+                      "title": "2. Get Care",
+                      "highlight": "Without Delay",
+                      "text": "Many plans offer cashless treatment at network hospitals, which means you can be admitted and treated without arranging a large payment first. Check the hospital list near your home before you buy."
+                    },
+                    {
+                      "title": "3. Cover the",
+                      "highlight": "Whole Family",
+                      "text": "A family floater plan protects your spouse, children, and sometimes parents under a single sum insured. Review the waiting periods and exclusions so you know exactly what is covered and from when."
+                    }
+                  ],
+                  "tip": {
+                    "title": "Tip: Read the Waiting Periods",
+                    "text": "Most policies apply a waiting period to pre-existing conditions and certain treatments. Knowing these before you buy helps you avoid surprises at claim time."
+                  }
+                }
+              },
+              {
+                "slug": "travel-insurance-your-companion-for-a-worry-free-trip",
+                "category": "Travel Insurance",
+                "date": "2026-08-10",
+                "title": "Travel Insurance: Your Companion for a Worry-Free Trip",
+                "titleLines": [
+                  "Travel Insurance: Your",
+                  "Companion for a Worry-Free Trip"
+                ],
+                "text": "Learn why travel insurance is important and how it protects you from unexpected events during your journey.",
+                "image": "/images/blog-3.webp",
+                "detail": {
+                  "image": "/images/blog-3.webp",
+                  "imageAlt": "Travellers watching a plane from an airport terminal",
+                  "comments": 2,
+                  "intro": "A trip takes weeks of planning, but a missed flight, a lost bag, or a sudden illness abroad can change it in minutes. Travel insurance is a small addition to your budget that keeps those setbacks from becoming expensive problems.",
+                  "sections": [
+                    {
+                      "title": "1. Medical Help",
+                      "highlight": "Away from Home",
+                      "text": "Treatment in another country can be costly and hard to arrange. Travel cover pays for emergency medical care and, where needed, evacuation, so you are not left negotiating bills in an unfamiliar place."
+                    },
+                    {
+                      "title": "2. Delays and",
+                      "highlight": "Cancellations",
+                      "text": "If your trip is cancelled or cut short for a covered reason, the policy can reimburse non-refundable bookings. Many plans also compensate for long flight delays and missed connections."
+                    },
+                    {
+                      "title": "3. Lost Baggage and",
+                      "highlight": "Documents",
+                      "text": "Losing your luggage or passport is stressful enough without the cost of replacing them. Cover for baggage and travel documents helps you get essentials quickly and continue your journey."
+                    }
+                  ],
+                  "tip": {
+                    "title": "Tip: Buy When You Book",
+                    "text": "Purchasing cover at the time you book your trip means cancellation benefits apply from day one, not just from the day you depart."
+                  }
+                }
+              },
+              {
+                "slug": "home-insurance-protect-what-matters-most",
+                "category": "Home Insurance",
+                "date": "2026-08-08",
+                "title": "Home Insurance: Protect What Matters Most",
+                "titleLines": [
+                  "Home Insurance: Protect",
+                  "What Matters Most"
+                ],
+                "text": "See how home insurance shields your house and belongings from fire, theft, and natural calamities.",
+                "image": "/images/blog-4.webp",
+                "detail": {
+                  "image": "/images/blog-4.webp",
+                  "imageAlt": "Modern family home at dusk",
+                  "comments": 4,
+                  "intro": "Your home is likely the most valuable thing you own, and everything inside it took years to build up. Home insurance protects both the structure and your belongings against events you cannot control.",
+                  "sections": [
+                    {
+                      "title": "1. Cover the",
+                      "highlight": "Structure",
+                      "text": "Fire, storms, floods, and other calamities can cause damage that is expensive to repair. Structure cover pays towards rebuilding or restoring your home so you are not starting again from nothing."
+                    },
+                    {
+                      "title": "2. Protect Your",
+                      "highlight": "Belongings",
+                      "text": "Furniture, appliances, electronics, and valuables can be insured against theft and damage. Keep a simple list of what you own and its approximate value to make any claim faster."
+                    },
+                    {
+                      "title": "3. Choose the Right",
+                      "highlight": "Sum Insured",
+                      "text": "Insure the structure for what it would cost to rebuild, not its market price, and review the amount whenever you renovate. Being under-insured can reduce what you receive at claim time."
+                    }
+                  ],
+                  "tip": {
+                    "title": "Tip: Renters Need Cover Too",
+                    "text": "If you rent, you can still insure your belongings. Contents-only cover is usually inexpensive and protects everything you have brought into the home."
+                  }
+                }
+              },
+              {
+                "slug": "motor-insurance-drive-with-complete-confidence",
+                "category": "Motor Insurance",
+                "date": "2026-08-05",
+                "title": "Motor Insurance: Drive with Complete Confidence",
+                "titleLines": [
+                  "Motor Insurance: Drive",
+                  "with Complete Confidence"
+                ],
+                "text": "Understand third-party and comprehensive cover, and how the right add-ons keep you protected on every journey.",
+                "image": "/images/blog-5.webp",
+                "detail": {
+                  "image": "/images/blog-5.webp",
+                  "imageAlt": "Car driving along a winding road at sunset",
+                  "comments": 6,
+                  "intro": "Every drive carries some risk, however careful you are. Motor insurance protects you from the cost of accidents, theft, and damage, and keeps you on the right side of the law.",
+                  "sections": [
+                    {
+                      "title": "1. Third-Party or",
+                      "highlight": "Comprehensive",
+                      "text": "Third-party cover pays for injury or damage you cause to others and is the legal minimum in many places. Comprehensive cover adds protection for your own vehicle against accidents, theft, fire, and natural events."
+                    },
+                    {
+                      "title": "2. Add-Ons That",
+                      "highlight": "Matter",
+                      "text": "Zero depreciation, roadside assistance, and engine protection can make a real difference when you claim. Choose add-ons based on your car’s age, where you drive, and how much you would want to pay out of pocket."
+                    },
+                    {
+                      "title": "3. Keep Your",
+                      "highlight": "No-Claim Bonus",
+                      "text": "Each claim-free year usually earns a discount on your next premium. Renew on time and think twice before claiming for very small repairs, so the bonus keeps building."
+                    }
+                  ],
+                  "tip": {
+                    "title": "Tip: Renew Before Expiry",
+                    "text": "A lapsed policy can mean losing your no-claim bonus and driving uninsured. Set a reminder a few weeks before your renewal date."
+                  }
+                }
+              },
+              {
+                "slug": "business-insurance-safeguard-what-you-have-built",
+                "category": "Business Insurance",
+                "date": "2026-08-02",
+                "title": "Business Insurance: Safeguard What You’ve Built",
+                "titleLines": [
+                  "Business Insurance: Safeguard",
+                  "What You’ve Built"
+                ],
+                "text": "Learn how the right cover protects your assets, your people, and your income when something goes wrong.",
+                "image": "/images/blog-6.webp",
+                "detail": {
+                  "image": "/images/blog-6.webp",
+                  "imageAlt": "Business owner meeting with an insurance advisor",
+                  "comments": 7,
+                  "intro": "A business takes years to build and can be set back by a single unexpected event. Business insurance helps you absorb the shock and keep trading while you recover.",
+                  "sections": [
+                    {
+                      "title": "1. Protect Your",
+                      "highlight": "Assets",
+                      "text": "Premises, equipment, and stock are the foundation of your operations. Property cover helps you repair or replace them after fire, theft, or damage so work can resume sooner."
+                    },
+                    {
+                      "title": "2. Cover Your",
+                      "highlight": "Liabilities",
+                      "text": "A customer injury, a faulty product, or a professional error can lead to claims against you. Liability cover pays for legal costs and compensation that could otherwise threaten the business."
+                    },
+                    {
+                      "title": "3. Keep Income",
+                      "highlight": "Flowing",
+                      "text": "If you have to close temporarily, business interruption cover can replace lost income and help with fixed costs such as rent and salaries until you are back on your feet."
+                    }
+                  ],
+                  "tip": {
+                    "title": "Tip: Review Cover as You Grow",
+                    "text": "New staff, new premises, or new services all change your risks. Revisit your policy every year so your cover grows with the business."
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      "BlogDetail": {
+        "variants": {
+          "InsuranceBlogDetail1": {
+            "bannerTitle": "Blogs Detail",
+            "author": "By Admin",
+            "commentsLabel": "Comments",
+            "latestTitle": "Latest Blogs",
+            "categoriesTitle": "Categories"
+          }
+        }
+      },
+      "EnquiryForm": {
+        "variants": {
+          "InsuranceEnquiryForm1": {
+            "name": "Full Name *",
+            "email": "Email Address *",
+            "phone": "Phone Number *",
+            "plan": "Select Insurance Plan *",
+            "planShort": "Select Plan*",
+            "message": "Your Message (Optional)",
+            "submit": "Submit Enquiry",
+            "note": "Your information is safe with us. We never share your data with third parties."
+          }
+        }
+      },
+      "EnquirePage": {
+        "variants": {
+          "InsuranceEnquirePage1": {
+            "eyebrow": "Get in Touch",
+            "title": [
+              "We’re Here to Help",
+              "You Find the Right"
+            ],
+            "highlight": "Insurance Plan",
+            "text": "Whether you have a question, need guidance, or want a personalized quote, our team is ready to assist you. Fill out the form and we’ll connect with you shortly.",
+            "points": [
+              {
+                "icon": "headset",
+                "title": "Expert Guidance",
+                "text": [
+                  "Get advice from our experienced",
+                  "insurance consultants."
+                ]
+              },
+              {
+                "icon": "clock",
+                "title": "Quick Response",
+                "text": [
+                  "We value your time and respond",
+                  "as quickly as possible."
+                ]
+              },
+              {
+                "icon": "shield-check",
+                "title": "Personalized Solutions",
+                "text": [
+                  "Tailored plans to match your",
+                  "unique needs and goals."
+                ]
+              }
+            ],
+            "formTitle": "Send Us an",
+            "formHighlight": "Enquiry",
+            "formText": "Fill in your details and our team will get back to you shortly."
+          }
+        }
+      },
+      "ContactPage": {
+        "variants": {
+          "InsuranceContactPage1": {
+            "eyebrow": "Contact Us",
+            "title": [
+              "Get in",
+              "touch"
+            ],
+            "highlight": "",
+            "text": "Have a project in mind? Get in touch with our team to discuss your ideas, and we'll help turn them into reality with the right strategy and solutions.",
+            "sectionHeading": "Contact Information",
+            "cards": [
+              {
+                "icon": "phone-solid",
+                "title": "Phone Number",
+                "field": "phones",
+                "href": "tel:+1123456789"
+              },
+              {
+                "icon": "mail-solid",
+                "title": "Email Address",
+                "field": "emails",
+                "href": "mailto:info@domainname.com"
+              },
+              {
+                "icon": "pin-solid",
+                "title": "Our Location",
+                "field": "address",
+                "href": "https://maps.google.com/?q=Lorem+City"
+              }
+            ],
+            "socials": [
+              {
+                "icon": "pinterest",
+                "href": "https://pinterest.com",
+                "label": "Pinterest"
+              },
+              {
+                "icon": "x",
+                "href": "https://x.com",
+                "label": "X"
+              },
+              {
+                "icon": "facebook",
+                "href": "https://facebook.com",
+                "label": "Facebook"
+              },
+              {
+                "icon": "instagram",
+                "href": "https://instagram.com",
+                "label": "Instagram"
+              }
+            ],
+            "formTitle": "Get in touch",
+            "formHighlight": "",
+            "formText": "Connect your backend to receive and process actual contact submissions.",
+            "form": {
+              "eyebrow": "Contact Us",
+              "heading": "Get in touch",
+              "successTitle": "Thank You!",
+              "successText": "Your form interaction was successful. Connect your backend to receive and process actual contact submissions.",
+              "resetLabel": "Send another message",
+              "fields": {
+                "firstName": {
+                  "label": "First Name*",
+                  "placeholder": "Enter First Name"
+                },
+                "lastName": {
+                  "label": "Last Name*",
+                  "placeholder": "Enter Last Name"
+                },
+                "email": {
+                  "label": "Email Address*",
+                  "placeholder": "Enter Email Address"
+                },
+                "phone": {
+                  "label": "Phone number*",
+                  "placeholder": "Phone Number"
+                },
+                "message": {
+                  "label": "Message*",
+                  "placeholder": "Enter Message"
+                }
+              },
+              "submittingLabel": "Sending...",
+              "submitLabel": "Send Message"
+            },
+            "location": {
+              "mapCard": {
+                "title": "Our Location",
+                "field": "address"
+              }
+            },
+            "hero": {
+              "breadcrumbLabel": "Breadcrumb",
+              "image": {
+                "src": "/images/attorney.webp",
+                "alt": "Professional businesswoman in a modern office"
+              },
+              "heading": "Contact Us",
+              "homeLabel": "Home",
+              "homeHref": "/",
+              "currentLabel": "Contact Us"
+            }
+          }
+        }
+      },
+      "ThankYouPage": {
+        "variants": {
+          "InsuranceThankYouPage1": {
+            "pageTitle": "Thank You",
+            "title": "Thank",
+            "highlight": "You!",
+            "subtitle": "Your Enquiry Has Been Submitted Successfully.",
+            "text": [
+              "We have received your details and our team will get back to you shortly",
+              "with the best insurance options for your needs."
+            ],
+            "primaryButton": {
+              "label": "Back to Home",
+              "href": "/"
+            },
+            "secondaryButton": {
+              "label": "Explore Insurance Plans",
+              "href": "/insurance-plans"
+            },
+            "points": [
+              {
+                "icon": "headset",
+                "title": "Expert Support",
+                "text": [
+                  "Our team is ready",
+                  "to assist you."
+                ]
+              },
+              {
+                "icon": "clock",
+                "title": "Quick Response",
+                "text": [
+                  "We’ll get back to you",
+                  "shortly."
+                ]
+              },
+              {
+                "icon": "file-text",
+                "title": "Personalized Plans",
+                "text": [
+                  "Tailored solutions",
+                  "for your needs."
+                ]
+              },
+              {
+                "icon": "shield-check",
+                "title": "Trusted Guidance",
+                "text": [
+                  "Make confident",
+                  "decisions with us."
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "FaqPage": {
+        "variants": {
+          "InsuranceFaqPage1": {
+            "title": "Frequently Asked Questions",
+            "intro": "Answers to common questions about choosing insurance, claims, tax benefits, and policy add-ons.",
+            "items": [
+              {
+                "question": "How do I choose the best insurance plan for my family?",
+                "answer": "Our certified advisors assess your family size, current medical history, liabilities, and long-term financial goals to recommend the most cost-effective and comprehensive coverage."
+              },
+              {
+                "question": "How does Surevia help during insurance claim settlements?",
+                "answer": "We provide dedicated end-to-end claim assistance: from filing initial paperwork and coordinating directly with hospital/insurer TPA desks to ensuring full settlement disbursement without delays."
+              },
+              {
+                "question": "Are tax benefits available under Indian insurance laws?",
+                "answer": "Yes, premiums paid towards life insurance qualify for deductions under Section 80C, while health insurance premiums qualify under Section 80D of the Income Tax Act."
+              },
+              {
+                "question": "Can I customize policy add-ons and riders?",
+                "answer": "Absolutely. You can enhance your coverage with riders like Critical Illness, Accidental Disability, Zero Depreciation, and Maternity Coverage according to your needs."
+              }
+            ]
+          }
+        }
+      },
+      "PolicyPages": {
+        "variants": {
+          "InsurancePolicyPages1": {
+            "contactPrompt": "Questions? Contact us at",
+            "privacy": {
+              "intro": "Your trust matters to us. This policy explains how Surevia handles information you choose to share when you visit our website or contact our team.",
+              "sections": [
+                {
+                  "title": "Information you share",
+                  "text": "When you submit an enquiry or contact us, we may receive details such as your name, phone number, email address, and the insurance information you include in your message. Please avoid sending sensitive personal or financial information through general website forms."
+                },
+                {
+                  "title": "How we use information",
+                  "text": "We use enquiry details to respond to you, understand the cover you are asking about, and provide relevant guidance. If you ask us to help you explore a plan, we may use the details you provide to coordinate that request with the relevant insurance provider."
+                },
+                {
+                  "title": "Sharing and protection",
+                  "text": "We do not offer personal information for sale. Information may be shared with a relevant insurer or service provider when needed to respond to a request you make, or where disclosure is required by law. We take reasonable care in handling enquiry information, but no method of transmission or storage can be guaranteed completely secure."
+                },
+                {
+                  "title": "Your choices",
+                  "text": "You can choose not to provide information, though we may then be unable to respond to an enquiry. To ask about information you have sent us or request an update, email {email}."
+                },
+                {
+                  "title": "Insurance information",
+                  "text": "Website content is general information, not a substitute for an insurer’s policy wording or a personalized financial recommendation. The insurer’s documents and terms govern any cover you purchase."
+                }
+              ]
+            },
+            "terms": {
+              "intro": "These terms apply when you access the Surevia website. By using the site, you agree to use it lawfully and in a way that does not interfere with other visitors.",
+              "sections": [
+                {
+                  "title": "Website information",
+                  "text": "We aim to keep website information useful and current, but plan descriptions and other content are provided for general information and may change. They are not an offer of insurance, a guarantee of eligibility, or personal financial advice."
+                },
+                {
+                  "title": "Insurance applications and cover",
+                  "text": "Insurance products are subject to the insurer’s eligibility rules, underwriting, policy wording, exclusions, limits, and final approval. Always review the insurer’s official documents before applying or making a decision. A request sent through this website does not itself create insurance cover."
+                },
+                {
+                  "title": "Acceptable use",
+                  "text": "You must not misuse this website, attempt to gain unauthorized access, disrupt its operation, or submit information that is unlawful or belongs to another person without permission."
+                },
+                {
+                  "title": "Content and external websites",
+                  "text": "Website text, branding, and materials belong to Surevia or their respective owners. Links to other websites are provided for convenience; we do not control and are not responsible for their content or practices."
+                },
+                {
+                  "title": "Changes and contact",
+                  "text": "We may update these terms or website content as our services change. Continued use of the site after an update means you accept the revised terms. For questions, contact {email}."
+                }
+              ]
+            },
+            "cookies": {
+              "intro": "Cookies are small files that a website can store in your browser. This page describes how cookies may support your visit to the Surevia website and how you can manage them.",
+              "sections": [
+                {
+                  "title": "Why cookies may be used",
+                  "text": "Cookies and similar browser storage can help a website work reliably, remember a preference, understand how pages are used, or support embedded services. The specific cookies in use can vary as the website and its features change."
+                },
+                {
+                  "title": "Managing cookies",
+                  "text": "Most browsers let you review, block, or delete cookies in their privacy or site settings. Blocking some cookies may affect how parts of a website work. Changes made in your browser apply to that browser and device."
+                },
+                {
+                  "title": "Third-party services",
+                  "text": "If pages include content or tools provided by another company, that provider may use its own cookies under its own policy. Review the provider’s information for details about its practices."
+                },
+                {
+                  "title": "Updates",
+                  "text": "We may revise this page when website features or cookie practices change. Questions about this policy can be sent to {email}."
+                }
+              ]
+            }
+          }
+        }
+      },
+      "SitemapPage": {
+        "variants": {
+          "InsuranceSitemapPage1": {
+            "pagesTitle": "Pages",
+            "policiesTitle": "Policies"
+          }
+        }
+      },
+      "Footer": {
+        "variants": {
+          "InsuranceFooter1": {
+            "about": "We provide trusted legal guidance to individuals, families, and businesses. Our experienced attorneys are committed to protecting your rights with integrity, professionalism.",
+            "columns": [
+              {
+                "title": "Quick Links",
+                "source": "links",
+                "links": [
+                  {
+                    "label": "Home",
+                    "href": "#home"
+                  },
+                  {
+                    "label": "About Us",
+                    "href": "#about"
+                  },
+                  {
+                    "label": "Services",
+                    "href": "#services"
+                  },
+                  {
+                    "label": "Why Choose Us",
+                    "href": "#why-choose-us"
+                  },
+                  {
+                    "label": "Our Team",
+                    "href": "#teams"
+                  },
+                  {
+                    "label": "Testimonials",
+                    "href": "#testimonials"
+                  },
+                  {
+                    "label": "Contact Us",
+                    "href": "#contact"
+                  }
+                ]
+              },
+              {
+                "title": "Our Services",
+                "source": "services",
+                "links": [
+                  {
+                    "label": "Family Legal Matters",
+                    "href": "#services"
+                  },
+                  {
+                    "label": "Personal Injury Claims",
+                    "href": "#services"
+                  },
+                  {
+                    "label": "Corporate Legal Advisory",
+                    "href": "#services"
+                  },
+                  {
+                    "label": "Civil Litigation Services",
+                    "href": "#services"
+                  },
+                  {
+                    "label": "Business Law Solutions",
+                    "href": "#services"
+                  },
+                  {
+                    "label": "Legal Protection Services",
+                    "href": "#services"
+                  }
+                ]
+              }
+            ],
+            "followUsLabel": "Follow Us",
+            "contactTitle": "Contact Information",
+            "copyrightYear": 2026,
+            "contactDetails": [
+              {
+                "title": "Phone Number",
+                "value": "+1 00000000",
+                "href": "tel:+100000000",
+                "icon": "phone"
+              },
+              {
+                "title": "Email Address",
+                "value": "info@XYZ.com",
+                "href": "mailto:info@XYZ.com",
+                "icon": "mail"
+              },
+              {
+                "title": "Our Location",
+                "value": "742 Evergreen Terrace (or 123 Main St), Springfield, IL (Illinois), 62704, United States",
+                "href": "https://maps.google.com/?q=742+Evergreen+Terrace,+Springfield,+IL+62704",
+                "icon": "map-pin"
+              }
+            ],
+            "contact": [
+              {
+                "icon": "pin-solid",
+                "field": "address"
+              },
+              {
+                "icon": "phone-solid",
+                "field": "phone"
+              },
+              {
+                "icon": "mail-solid",
+                "field": "email"
+              },
+              {
+                "icon": "clock",
+                "field": "hoursShort"
+              }
+            ],
+            "copyright": "Copyright © {year}. All Rights Reserved. Powered By Lestow."
+          }
+        }
+      }
+    }
+  }
+}
