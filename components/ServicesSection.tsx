@@ -64,7 +64,7 @@ export default function ServicesSection() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.3 }}
           transition={{ duration: 0.7 }}
-          className="mx-auto mb-14 max-w-[650px] text-center sm:mb-16"
+          className="mx-auto mb-8 max-w-[650px] text-center sm:mb-12"
         >
           {/* Eyebrow */}
           <div className="

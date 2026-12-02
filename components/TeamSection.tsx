@@ -3,6 +3,7 @@
 
 import { useRef, useState } from "react";
 import Image from "next/image";
+import dynamic from "next/dynamic";
 import { motion } from "framer-motion";
 import { ArrowLeft, ArrowRight, Gavel } from "lucide-react";
 
@@ -13,13 +14,18 @@ import {
   FaInstagram,
 } from "react-icons/fa6";
 
-import { Swiper, SwiperSlide } from "swiper/react";
+import { SwiperSlide } from "swiper/react";
 import { Autoplay, A11y } from "swiper/modules";
 import type { Swiper as SwiperInstance } from "swiper";
 
 import "swiper/css";
 
 import { teamContent } from "@/data";
+
+const Swiper = dynamic(
+  () => import("swiper/react").then((module) => module.Swiper),
+  { ssr: false }
+);
 
 const teamMembers = teamContent.members;
 
