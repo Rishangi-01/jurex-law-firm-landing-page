@@ -1,7 +1,7 @@
 
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import { AnimatePresence, motion } from "framer-motion";
 import {
@@ -24,6 +24,8 @@ export default function Navbar() {
   const [activeSection, setActiveSection] = useState("home");
   const [menuOpen, setMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  const manualOverrideRef = useRef(false);
+  const manualOverrideTimerRef = useRef<number | null>(null);
 
   // Sticky navbar background on scroll
   useEffect(() => {
@@ -40,40 +42,73 @@ export default function Navbar() {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  // Automatic active section detection
   useEffect(() => {
-    const sections = navLinks
-      .map((link) => document.querySelector(link.href))
-      .filter(Boolean) as HTMLElement[];
-
-    const observer = new IntersectionObserver(
-      (entries) => {
-        const visibleSections = entries
-          .filter((entry) => entry.isIntersecting)
-          .sort(
-            (a, b) =>
-              b.intersectionRatio - a.intersectionRatio
-          );
-
-        if (visibleSections.length > 0) {
-          setActiveSection(visibleSections[0].target.id);
-        }
-      },
-      {
-        root: null,
-        rootMargin: "-25% 0px -60% 0px",
-        threshold: [0, 0.1, 0.25, 0.5, 0.75],
+    return () => {
+      if (manualOverrideTimerRef.current !== null) {
+        window.clearTimeout(manualOverrideTimerRef.current);
       }
-    );
-
-    sections.forEach((section) => observer.observe(section));
-
-    return () => observer.disconnect();
+    };
   }, []);
 
-  // Close mobile menu on navigation
-  const handleNavigation = () => {
+  // Automatic active section detection
+  useEffect(() => {
+    const sections = [
+      ...navLinks
+        .map((link) => document.querySelector(link.href))
+        .filter((section): section is HTMLElement => section instanceof HTMLElement),
+      ...(document.querySelector("#contact")
+        ? [document.querySelector("#contact") as HTMLElement]
+        : []),
+    ].filter((section, index, allSections) => allSections.indexOf(section) === index);
+
+    const updateActiveSection = () => {
+      if (manualOverrideRef.current) {
+        return;
+      }
+
+      const activeLine = window.innerHeight * 0.35;
+      const currentSection = sections
+        .filter((section) => section.getBoundingClientRect().top <= activeLine)
+        .at(-1);
+      const nextActiveSection = currentSection?.id ?? sections[0]?.id;
+
+      if (nextActiveSection) {
+        setActiveSection(nextActiveSection);
+      }
+    };
+
+    window.addEventListener("scroll", updateActiveSection, { passive: true });
+    window.addEventListener("resize", updateActiveSection);
+    updateActiveSection();
+
+    return () => {
+      window.removeEventListener("scroll", updateActiveSection);
+      window.removeEventListener("resize", updateActiveSection);
+    };
+  }, []);
+
+  // Close mobile menu and set the intended section immediately
+  const handleNavigation = (href?: string) => {
     setMenuOpen(false);
+
+    if (href) {
+      setActiveSection(href.substring(1));
+    }
+  };
+
+  const handleConsultationNavigation = () => {
+    setMenuOpen(false);
+    setActiveSection("contact");
+    manualOverrideRef.current = true;
+
+    if (manualOverrideTimerRef.current !== null) {
+      window.clearTimeout(manualOverrideTimerRef.current);
+    }
+
+    manualOverrideTimerRef.current = window.setTimeout(() => {
+      manualOverrideRef.current = false;
+      manualOverrideTimerRef.current = null;
+    }, 1500);
   };
 
   return (
@@ -99,7 +134,7 @@ export default function Navbar() {
         {/* LOGO */}
         <a
           href={navigationContent.links[0].href}
-          onClick={handleNavigation}
+          onClick={() => handleNavigation(navigationContent.links[0].href)}
           className="relative z-10 flex shrink-0 items-center"
           aria-label={siteContent.homeLinkLabel}
         >
@@ -120,7 +155,7 @@ export default function Navbar() {
             <motion.a
               key={link.label}
               href={link.href}
-              onClick={handleNavigation}
+              onClick={() => handleNavigation(link.href)}
               initial={{ opacity: 0, y: -10 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{
@@ -161,6 +196,7 @@ export default function Navbar() {
         {/* DESKTOP CTA */}
         <motion.a
           href={navigationContent.button.href}
+          onClick={handleConsultationNavigation}
           whileHover={{ scale: 1.035 }}
           whileTap={{ scale: 0.96 }}
           className="
@@ -241,7 +277,7 @@ export default function Navbar() {
                   <motion.a
                     key={link.label}
                     href={link.href}
-                    onClick={handleNavigation}
+                    onClick={() => handleNavigation(link.href)}
                     initial={{ opacity: 0, x: -15 }}
                     animate={{ opacity: 1, x: 0 }}
                     transition={{ delay: index * 0.06 }}
@@ -268,7 +304,7 @@ export default function Navbar() {
                 {/* MOBILE CTA */}
                 <motion.a
                   href={navigationContent.button.href}
-                  onClick={handleNavigation}
+                  onClick={handleConsultationNavigation}
                   whileTap={{ scale: 0.97 }}
                   className="
                     mt-5 flex items-center justify-between

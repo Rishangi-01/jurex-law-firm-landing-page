@@ -30,7 +30,7 @@ export default function ServicesSection() {
         bg-[#fff] py-8 sm:py-12 lg:py-16
       "
     >
-      {/* Background Dotted Pattern */}
+      
       <div
         className="
           pointer-events-none absolute inset-0
@@ -47,7 +47,7 @@ export default function ServicesSection() {
         }}
       />
 
-      {/* Background Glow */}
+      
       <div
         className="
           pointer-events-none absolute -right-40 -top-40
@@ -58,7 +58,7 @@ export default function ServicesSection() {
 
       <div className="relative z-10 mx-auto max-w-[1600px] px-5 sm:px-12 xl:px-16">
 
-        {/* ================= SECTION HEADER ================= */}
+        
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -84,7 +84,7 @@ export default function ServicesSection() {
             </span>
           </div>
 
-          {/* Heading */}
+        
           <h2 className="
             text-[34px] font-semibold
             leading-tight tracking-[-1px]
@@ -94,7 +94,7 @@ export default function ServicesSection() {
             {servicesContent.title}
           </h2>
 
-          {/* Description */}
+        
           <p className="
             mx-auto mt-4 max-w-[600px]
             text-[14px] leading-[1.8]
@@ -105,7 +105,7 @@ export default function ServicesSection() {
           </p>
         </motion.div>
 
-        {/* ================= SERVICES SLIDER ================= */}
+        
         <motion.div
           variants={containerVariants}
           initial="hidden"

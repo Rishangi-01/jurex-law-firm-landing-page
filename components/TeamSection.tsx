@@ -1,14 +1,9 @@
-
 "use client";
 
 import { useCallback, useEffect, useState } from "react";
 import Image from "next/image";
 import { motion } from "framer-motion";
-import {
-  ArrowLeft,
-  ArrowRight,
-  Gavel,
-} from "lucide-react";
+import { ArrowLeft, ArrowRight, Gavel } from "lucide-react";
 
 import {
   FaFacebookF,
@@ -27,23 +22,16 @@ const socialLinks = teamContent.socials.map((social, index) => ({
   Icon: socialIcons[index],
 }));
 
-
 // =========================================
 // INFINITE SLIDER LOGIC
 // =========================================
 
 // Duplicate cards 3 times for seamless looping
-const loopedMembers = [
-  ...teamMembers,
-  ...teamMembers,
-  ...teamMembers,
-];
+const loopedMembers = [...teamMembers, ...teamMembers, ...teamMembers];
 
 export default function TeamSection() {
   // Start from the middle copy
-  const [currentIndex, setCurrentIndex] = useState(
-    teamMembers.length
-  );
+  const [currentIndex, setCurrentIndex] = useState(teamMembers.length);
 
   const [visibleCards, setVisibleCards] = useState(4);
   const [isPaused, setIsPaused] = useState(false);
@@ -52,10 +40,7 @@ export default function TeamSection() {
 
   const totalCards = teamMembers.length;
 
-  const maxIndex = Math.max(
-    0,
-    totalCards - visibleCards
-  );
+  const maxIndex = Math.max(0, totalCards - visibleCards);
 
   // =========================================
   // RESPONSIVE CARDS
@@ -119,10 +104,7 @@ export default function TeamSection() {
 
     // Reached the end of the middle copy
     // Jump to the identical first card in middle copy
-    if (
-      currentIndex === 0 ||
-      currentIndex === totalCards * 2
-    ) {
+    if (currentIndex === 0 || currentIndex === totalCards * 2) {
       setIsJumping(true);
       setCurrentIndex(totalCards);
 
@@ -138,11 +120,7 @@ export default function TeamSection() {
   // =========================================
 
   useEffect(() => {
-    if (
-      isPaused ||
-      isJumping ||
-      totalCards <= visibleCards
-    ) {
+    if (isPaused || isJumping || totalCards <= visibleCards) {
       return;
     }
 
@@ -151,18 +129,10 @@ export default function TeamSection() {
     }, 3500);
 
     return () => window.clearInterval(interval);
-  }, [
-    isPaused,
-    isJumping,
-    visibleCards,
-    totalCards,
-  ]);
-
+  }, [isPaused, isJumping, visibleCards, totalCards]);
 
   const activeIndex =
-    ((currentIndex - totalCards) % totalCards + totalCards) %
-    totalCards;
-
+    (((currentIndex - totalCards) % totalCards) + totalCards) % totalCards;
 
   return (
     <section
@@ -170,10 +140,8 @@ export default function TeamSection() {
       className="relative w-full overflow-hidden bg-[#f5f2ef] py-8 sm:py-12 lg:py-16"
     >
       <div className="mx-auto max-w-[1600px] px-5 sm:px-12 xl:px-16">
-
         {/* ================= HEADER ================= */}
         <div className="mb-12 flex flex-col items-start justify-between gap-7 sm:mb-14 lg:flex-row lg:items-center">
-
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -182,36 +150,40 @@ export default function TeamSection() {
             className="max-w-[850px]"
           >
             {/* Eyebrow */}
-            <div className="
+            <div
+              className="
               mb-4 inline-flex items-center gap-2
               rounded-full border border-[#b86c54]/25
               px-3 py-1.5
-            ">
+            "
+            >
               <span className="h-2 w-2 rounded-full bg-[#b86c54]" />
 
-              <span className="
+              <span
+                className="
                 font-serif text-[15px]
                 tracking-wide text-[#172c3b]
-              ">
+              "
+              >
                 {teamContent.eyebrow}
               </span>
             </div>
 
             {/* Heading */}
-            <h2 className="
+            <h2
+              className="
               font-serif text-[35px] font-normal
               leading-[1.16] tracking-[-1px]
               text-[#10283d]
               sm:text-[44px]
               lg:text-[46px]
               xl:text-[48px]
-            ">
+            "
+            >
               {teamContent.title}
               <br className="hidden sm:block" />
               {teamContent.titleLine2}{" "}
-              <span className="text-[#b86c54]">
-                {teamContent.highlight}
-              </span>
+              <span className="text-[#b86c54]">{teamContent.highlight}</span>
             </h2>
           </motion.div>
 
@@ -265,45 +237,40 @@ export default function TeamSection() {
 
         {/* ================= TEAM SLIDER ================= */}
         <div
-  className="relative"
-  onMouseEnter={() => setIsPaused(true)}
-  onMouseLeave={() => {
-    setIsPaused(false);
-    setHoveredCard(null);
-  }}
->
-          
-<div className="overflow-hidden">
-  <motion.div
-    className="flex"
-    animate={{
-      x: `-${currentIndex * (100 / loopedMembers.length)}%`,
-    }}
-    transition={{
-      duration: isJumping ? 0 : 0.85,
-      ease: [0.22, 1, 0.36, 1],
-    }}
-    onAnimationComplete={handleAnimationComplete}
-    style={{
-      width: `${
-        (loopedMembers.length / visibleCards) * 100
-      }%`,
-    }}
-  >
-    {loopedMembers.map((member, index) => {
-      const isHovered = hoveredCard === member.id;
-
-      return (
-        <div
-          key={`${member.id}-${index}`}
-          className="px-1.5 sm:px-2.5"
-          style={{
-            flex: `0 0 ${
-              100 / loopedMembers.length
-            }%`,
+          className="relative"
+          onMouseEnter={() => setIsPaused(true)}
+          onMouseLeave={() => {
+            setIsPaused(false);
+            setHoveredCard(null);
           }}
         >
-          <motion.article
+          <div className="overflow-hidden">
+            <motion.div
+              className="flex"
+              animate={{
+                x: `-${currentIndex * (100 / loopedMembers.length)}%`,
+              }}
+              transition={{
+                duration: isJumping ? 0 : 0.85,
+                ease: [0.22, 1, 0.36, 1],
+              }}
+              onAnimationComplete={handleAnimationComplete}
+              style={{
+                width: `${(loopedMembers.length / visibleCards) * 100}%`,
+              }}
+            >
+              {loopedMembers.map((member, index) => {
+                const isHovered = hoveredCard === member.id;
+
+                return (
+                  <div
+                    key={index}
+                    className="px-1.5 sm:px-2.5"
+                    style={{
+                      flex: `0 0 ${100 / loopedMembers.length}%`,
+                    }}
+                  >
+                    <motion.article
                       initial={{ opacity: 0, y: 35 }}
                       whileInView={{ opacity: 1, y: 0 }}
                       viewport={{ once: true, amount: 0.15 }}
@@ -317,7 +284,7 @@ export default function TeamSection() {
                       onBlur={(event) => {
                         if (
                           !event.currentTarget.contains(
-                            event.relatedTarget as Node | null
+                            event.relatedTarget as Node | null,
                           )
                         ) {
                           setHoveredCard(null);
@@ -390,7 +357,7 @@ export default function TeamSection() {
                           pointerEvents: isHovered ? "auto" : "none",
                         }}
                       >
-                        {/* Social Media Icons */}
+                        
                         <div className="flex justify-end">
                           <div className="flex flex-col gap-2.5">
                             {socialLinks.map(({ key, Icon, label }, i) => (
@@ -483,37 +450,11 @@ export default function TeamSection() {
                         <Gavel size={21} strokeWidth={1.7} />
                       </motion.div>
                     </motion.article>
-
-        </div>
-      );
-    })}
-  </motion.div>
-</div>
-
-        </div>
-
-        {/* ================= PAGINATION ================= */}
-        <div className="mt-9 flex items-center justify-center gap-2">
-          {Array.from({ length: maxIndex + 1 }).map((_, index) => (
-            <button
-              key={index}
-              type="button"
-              onClick={() => setCurrentIndex(totalCards + index)}
-              aria-label={teamContent.slideLabelTemplate.replace(
-                "{number}",
-                String(index + 1)
-              )}
-              aria-current={activeIndex === index ? "true" : undefined}
-              className={`
-                h-2 rounded-full transition-all duration-500
-                ${
-                  activeIndex === index
-                    ? "w-9 bg-[#b86c54]"
-                    : "w-2 bg-[#b86c54]/25 hover:bg-[#b86c54]/60"
-                }
-              `}
-            />
-          ))}
+                  </div>
+                );
+              })}
+            </motion.div>
+          </div>
         </div>
 
       </div>

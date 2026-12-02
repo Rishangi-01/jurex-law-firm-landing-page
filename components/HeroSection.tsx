@@ -166,12 +166,6 @@ export default function HeroSection() {
           />
         </motion.div>
 
-        {/* ================= SLIDE INDICATORS ================= */}
-        <div className="absolute bottom-7 left-1/2 flex -translate-x-1/2 items-center gap-2 md:bottom-6 md:left-[17%]">
-          <span className="h-[11px] w-[11px] rounded-full bg-[#b86c54]" />
-          <span className="h-[11px] w-[11px] rounded-full border border-[#b86c54] bg-transparent" />
-        </div>
-
         {/* ================= MOBILE EXPERIENCE BADGE ================= */}
         <div className="absolute right-6 top-7 flex items-center gap-2 rounded-full border border-white/20 bg-black/20 px-3 py-2 backdrop-blur-sm md:hidden">
           <span className="font-serif text-[22px] text-[#b86c54]">{hero.experienceValue}</span>

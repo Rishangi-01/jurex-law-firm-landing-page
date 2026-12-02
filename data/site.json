@@ -910,16 +910,16 @@
             "logo": "/images/logo.webp",
             "logoWhite": "/images/logo.webp",
             "addressLines": [
-              "Lorem City Office,",
-              "Main Road, City"
+              "742 Evergreen Terrace, Springfield,",
+              "62704, United States"
             ],
             "emails": [
-              "info@domainname.com",
-              "info@domainname.com"
+              "info@XYZ.com",
+              "info@XYZ.com"
             ],
             "phones": [
-              "+1 123 456 789",
-              "+1 123 456 789"
+              "+1 000000000",
+              "+1 000000000"
             ],
             "callLabel": "Phone Number",
             "bannerImage": "/images/legal-hero.webp",
@@ -1285,7 +1285,7 @@
             "socials": [
               {
                 "label": "Facebook",
-                "key": "facebook",
+                "key": "facebook",  
                 "icon": "facebook"
               },
               {
@@ -1310,60 +1310,60 @@
                 "name": "Sarah Mitchell",
                 "role": "Senior Attorney",
                 "image": "/images/team-01.webp",
-                "facebook": "#",
-                "twitter": "#",
-                "linkedin": "#",
-                "instagram": "#"
+                "facebook": "https://facebook.com",
+                "twitter": "https://x.com",
+                "linkedin": "https://linkedin.com",
+                "instagram": "https://instagram.com"
               },
               {
                 "id": 2,
                 "name": "James Anderson",
                 "role": "Managing Partner",
                 "image": "/images/team-02.webp",
-                "facebook": "#",
-                "twitter": "#",
-                "linkedin": "#",
-                "instagram": "#"
+                "facebook": "https://facebook.com",
+                "twitter": "https://x.com",
+                "linkedin": "https://linkedin.com",
+                "instagram": "https://instagram.com"
               },
               {
                 "id": 3,
                 "name": "Thomas Anderson",
                 "role": "Paralegal",
                 "image": "/images/team-03.webp",
-                "facebook": "#",
-                "twitter": "#",
-                "linkedin": "#",
-                "instagram": "#"
+                "facebook": "https://facebook.com",
+                "twitter": "https://x.com",
+                "linkedin": "https://linkedin.com",
+                "instagram": "https://instagram.com"
               },
               {
                 "id": 4,
                 "name": "Michael Carter",
                 "role": "Corporate Lawyer",
                 "image": "/images/team-04.webp",
-                "facebook": "#",
-                "twitter": "#",
-                "linkedin": "#",
-                "instagram": "#"
+                "facebook": "https://facebook.com",
+                "twitter": "https://x.com",
+                "linkedin": "https://linkedin.com",
+                "instagram": "https://instagram.com"
               },
               {
                 "id": 5,
                 "name": "Emily Johnson",
                 "role": "Family Law Attorney",
                 "image": "/images/hero-image.webp",
-                "facebook": "#",
-                "twitter": "#",
-                "linkedin": "#",
-                "instagram": "#"
+                "facebook": "https://facebook.com",
+                "twitter": "https://x.com",
+                "linkedin": "https://linkedin.com",
+                "instagram": "https://instagram.com"
               },
               {
                 "id": 6,
                 "name": "David Wilson",
                 "role": "Legal Consultant",
                 "image": "/images/customer-william.webp",
-                "facebook": "#",
-                "twitter": "#",
-                "linkedin": "#",
-                "instagram": "#"
+                "facebook": "https://facebook.com",
+                "twitter": "https://x.com",
+                "linkedin": "https://linkedin.com",
+                "instagram": "https://instagram.com"
               }
             ]
           }
@@ -2171,13 +2171,13 @@
                 "icon": "phone-solid",
                 "title": "Phone Number",
                 "field": "phones",
-                "href": "tel:+1123456789"
+                "href": "tel:+1000000000"
               },
               {
                 "icon": "mail-solid",
                 "title": "Email Address",
                 "field": "emails",
-                "href": "mailto:info@domainname.com"
+                "href": "mailto:info@XYZ.com"
               },
               {
                 "icon": "pin-solid",
@@ -2541,7 +2541,8 @@
                 "field": "hoursShort"
               }
             ],
-            "copyright": "Copyright © {year}. All Rights Reserved. Powered By Lestow."
+            "copyright": "Copyright © {year}. All Rights Reserved. Powered By ",
+            "designedBy": "Lestow."
           }
         }
       }

@@ -258,7 +258,7 @@ export default function FooterClient({ currentYear }: { currentYear: number }) {
       >
         <div className="mx-auto flex max-w-[1600px] flex-col items-center justify-center gap-3 px-5 py-6 text-center sm:px-8 sm:py-7 lg:px-10">
           <p className="text-xs text-[#e0e5e8] sm:text-[13px]">
-            {footerContent.copyright.replace("{year}", String(currentYear))}
+            {footerContent.copyright.replace("{year}", String(currentYear))} <a href="https://lestow.com" target="_blank">{footerContent.designedBy}</a>
           </p>
         </div>
       </motion.div>

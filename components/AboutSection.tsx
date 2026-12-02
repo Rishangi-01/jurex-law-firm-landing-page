@@ -29,7 +29,7 @@ export default function AboutSection() {
     >
       <div className="mx-auto grid max-w-[1600px] grid-cols-1 items-center gap-16 lg:grid-cols-2 lg:gap-16 xl:gap-20 px-5 sm:px-12 xl:px-16">
 
-        {/* ================= LEFT IMAGE SECTION ================= */}
+        
         <motion.div
           initial="hidden"
           whileInView="visible"
@@ -37,7 +37,7 @@ export default function AboutSection() {
           variants={fadeUp}
           className="relative mx-auto w-full max-w-[560px] lg:mx-0"
         >
-          {/* Gold Background Shape */}
+        
           <motion.div
             initial={{ opacity: 0, scale: 0.8 }}
             whileInView={{ opacity: 1, scale: 1 }}
@@ -52,7 +52,7 @@ export default function AboutSection() {
             "
           />
 
-          {/* Main Attorney Image */}
+        
           <motion.div
             initial={{ opacity: 0, scale: 0.94, x: -25 }}
             whileInView={{ opacity: 1, scale: 1, x: 0 }}
@@ -79,11 +79,11 @@ export default function AboutSection() {
               "
             />
 
-            {/* Subtle Image Overlay */}
+        
             <div className="absolute inset-0 bg-gradient-to-t from-black/10 via-transparent to-transparent" />
           </motion.div>
 
-          {/* Experience Floating Card */}
+        
           <motion.div
             initial={{ opacity: 0, y: 40, scale: 0.85 }}
             whileInView={{ opacity: 1, y: 0, scale: 1 }}
@@ -104,7 +104,7 @@ export default function AboutSection() {
               lg:-right-8
             "
           >
-            {/* Award Icon */}
+        
             <div className="relative mb-3 flex items-center justify-center">
               <Image
                 src={aboutContent.awardIcon}
@@ -131,10 +131,10 @@ export default function AboutSection() {
           </motion.div>
         </motion.div>
 
-        {/* ================= RIGHT CONTENT SECTION ================= */}
+        
         <div className="flex w-full flex-col pt-3 lg:pt-0">
 
-          {/* Eyebrow */}
+        
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -156,7 +156,7 @@ export default function AboutSection() {
             </span>
           </motion.div>
 
-          {/* Heading */}
+        
           <motion.h2
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -174,7 +174,7 @@ export default function AboutSection() {
             {aboutContent.title} {aboutContent.highlight}
           </motion.h2>
 
-          {/* Description */}
+        
           <motion.p
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -189,7 +189,7 @@ export default function AboutSection() {
             {aboutContent.homeText}
           </motion.p>
 
-          {/* Progress / Features */}
+        
           <div className="mt-9 flex flex-col gap-8">
 
             {progressData.map((item, index) => (
@@ -204,7 +204,7 @@ export default function AboutSection() {
                 }}
                 className="flex items-center gap-4 sm:gap-5"
               >
-                {/* Circular Progress */}
+        
                 <div
                   className="relative flex h-[49px] w-[49px] shrink-0 items-center justify-center rounded-full"
                   style={{
@@ -222,7 +222,7 @@ export default function AboutSection() {
                   </div>
                 </div>
 
-                {/* Feature Text */}
+        
                 <div className="flex-1">
                   <h3 className="
                     text-[16px] font-semibold
@@ -243,10 +243,10 @@ export default function AboutSection() {
             ))}
           </div>
 
-          {/* Divider */}
+        
           <div className="my-8 h-px w-full bg-gray-200" />
 
-          {/* Bottom CTA + Reviews */}
+        
           <motion.div
             initial={{ opacity: 0, y: 25 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -259,36 +259,10 @@ export default function AboutSection() {
             "
           >
 
-            {/* About Us Button */}
-            <motion.a
-              href={aboutContent.button.href}
-              whileHover={{ scale: 1.05 }}
-              whileTap={{ scale: 0.96 }}
-              className="
-                group flex shrink-0 items-center
-                gap-3 rounded-full
-                bg-[#b86c54] py-1.5 pl-5 pr-1.5
-                text-[14px] font-bold text-white
-                transition-colors duration-300
-                hover:bg-[#b99137]
-              "
-            >
-              {aboutContent.button.label}
-
-              <span className="
-                flex h-9 w-9 items-center justify-center
-                rounded-full bg-[#172c3b] text-white
-                transition-transform duration-300
-                group-hover:rotate-[-45deg]
-              ">
-                <ArrowRight size={20} />
-              </span>
-            </motion.a>
-
-            {/* Trusted Attorney Reviews */}
+        
             <div className="flex items-center gap-3">
 
-              {/* Avatars */}
+        
               <div className="flex shrink-0 items-center -space-x-3">
                 {aboutContent.attorneys.map((attorney, index) => (
                   <motion.div
@@ -316,7 +290,7 @@ export default function AboutSection() {
                 ))}
               </div>
 
-              {/* Review Details */}
+        
               <div className="min-w-0">
                 <h4 className="
                   whitespace-nowrap text-[13px]

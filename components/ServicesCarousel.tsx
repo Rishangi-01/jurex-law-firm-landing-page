@@ -63,9 +63,6 @@ export default function ServicesCarousel() {
         disableOnInteraction: false,
         pauseOnMouseEnter: true,
       }}
-      pagination={{
-        clickable: true,
-      }}
       breakpoints={{
         540: {
           slidesPerView: 1.5,
