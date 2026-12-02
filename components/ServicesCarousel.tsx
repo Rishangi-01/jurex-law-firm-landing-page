@@ -81,7 +81,7 @@ export default function ServicesCarousel() {
           spaceBetween: 26,
         },
       }}
-      className="overflow-visible overflow-x-hidden"
+      className="overflow-visible py-2"
     >
       {services.map((service) => {
         const Icon = service.icon;
