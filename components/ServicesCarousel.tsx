@@ -81,13 +81,13 @@ export default function ServicesCarousel() {
           spaceBetween: 26,
         },
       }}
-      className="overflow-visible py-2"
+      className="overflow-visible py-3"
     >
       {services.map((service) => {
         const Icon = service.icon;
 
         return (
-          <SwiperSlide key={service.title} className="!h-auto">
+          <SwiperSlide key={service.title} className="!h-auto py-3">
             <motion.div variants={cardVariants} className="h-full">
               <a
                 href={servicesContent.itemHref}
